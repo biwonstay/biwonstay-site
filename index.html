@@ -258,6 +258,18 @@ ul{padding:0;list-style:none}
 .ft a:hover{color:#fff}
 .ft-bot{margin-top:clamp(34px,5vw,56px);padding-top:22px;border-top:1px solid rgba(239,233,223,.14);display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;font-size:11.5px;color:rgba(239,233,223,.5)}
 
+/* ---------- room gallery extras / route map ---------- */
+.thumb{position:relative}
+.thumb-more{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,24,21,.44);color:#fff;font-size:14px;font-weight:700;letter-spacing:.06em}
+.route-fig{margin:clamp(6px,1.5vw,14px) 0 clamp(26px,4vw,40px)}
+.route-hero{display:block;width:100%;border-radius:2px;overflow:hidden;cursor:zoom-in;background:#e7e0d4;box-shadow:0 20px 48px rgba(31,28,24,.16)}
+.route-hero img{width:100%;height:auto}
+.route-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
+.route-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:2px;background:var(--pine);color:#F6F2EA;font-size:12.5px;font-weight:700;letter-spacing:.04em;transition:background .25s}
+.route-cta:hover{background:#2C372D}
+.route-note{font-size:12px;color:var(--mute);letter-spacing:.02em;line-height:1.7}
+@media(max-width:600px){.route-bar{gap:8px 12px}.route-cta{flex:1 1 100%;justify-content:center}}
+
 /* ---------- lightbox ---------- */
 .lb{position:fixed;inset:0;z-index:120;background:rgba(12,15,13,.95);display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}
 .lb.show{display:flex}
@@ -392,16 +404,16 @@ ul{padding:0;list-style:none}
         <p class="lede" style="max-width:30em" data-i18n="rooms_lead">각 층은 작은 집 한 채처럼 쓰입니다. 사진을 누르면 크게 볼 수 있습니다.</p>
       </div>
 
-      <article class="room" data-room="1F · STAY 1" data-photos="stay1-main.jpg|stay1-a.jpg|stay1-b.jpg|stay1-c.jpg|stay1-d.jpg|stay1-e.jpg">
+      <article class="room" data-room="1F · STAY 1" data-key="stay1">
         <div class="room-media reveal">
-          <button class="room-hero" type="button" data-idx="0" aria-label="1F STAY 1 사진 크게 보기">
-            <img class="room-main" src="stay1-main.jpg" alt="1층 STAY 1 전경 — 원형 천장 조명과 벙크 베드, 주방, 다이닝" loading="lazy">
+          <button class="room-hero" type="button" data-idx="0" aria-label="1F · STAY 1 사진 1 크게 보기">
+            <img class="room-main" src="stay1-main.jpg" alt="1F · STAY 1 — 원형 한지 조명과 벙크 베드, 주방">
           </button>
           <div class="thumbs">
-            <button class="thumb" type="button" data-idx="1" aria-label="1층 사진 2"><img src="stay1-a.jpg" alt="1층 벙크 베드와 원형 조명" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="2" aria-label="1층 사진 3"><img src="stay1-b.jpg" alt="1층 벙크 베드와 화장대" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="3" aria-label="1층 사진 4"><img src="stay1-c.jpg" alt="1층 다이닝 테이블 조식 세팅" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="4" aria-label="1층 사진 5"><img src="stay1-d.jpg" alt="1층 캡슐커피 스탠드와 카누 커피머신" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="1" aria-label="1F · STAY 1 사진 2"><img src="stay1-a.jpg" alt="벙크 베드와 화장대" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="2" aria-label="1F · STAY 1 사진 3"><img src="stay1-b.jpg" alt="벙크 베드 두 개와 다이닝" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="3" aria-label="1F · STAY 1 사진 4"><img src="stay1-c.jpg" alt="조식 세팅을 차린 다이닝 테이블" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="4" aria-label="1F · STAY 1 사진 5"><img src="stay1-d.jpg" alt="캡슐커피 스탠드와 카누 커피머신" loading="lazy"><span class="thumb-more">+16</span></button>
           </div>
         </div>
         <div class="room-body reveal">
@@ -416,20 +428,20 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r1_c4">세탁·건조기</span>
             <span class="tag" data-i18n="r1_c5">간이 주방</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open">사진 6장 전체 보기</button>
+          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
         </div>
       </article>
 
-      <article class="room flip" data-room="2F · STAY 2" data-photos="stay2-main.jpg|stay2-a.jpg|stay2-b.jpg|stay2-c.jpg|stay2-d.jpg">
+      <article class="room flip" data-room="2F · STAY 2" data-key="stay2">
         <div class="room-media reveal">
-          <button class="room-hero" type="button" data-idx="0" aria-label="2F STAY 2 사진 크게 보기">
-            <img class="room-main" src="stay2-main.jpg" alt="2층 STAY 2 — 대나무 한지 창과 좌식 테이블, 침대" loading="lazy">
+          <button class="room-hero" type="button" data-idx="0" aria-label="2F · STAY 2 사진 1 크게 보기">
+            <img class="room-main" src="stay2-main.jpg" alt="2F · STAY 2 — 대나무 한지 창과 좌식 테이블 조식">
           </button>
           <div class="thumbs">
-            <button class="thumb" type="button" data-idx="1" aria-label="2층 사진 2"><img src="stay2-a.jpg" alt="2층 대나무 한지 창과 침대" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="2" aria-label="2층 사진 3"><img src="stay2-b.jpg" alt="2층 객실 전경 — 계단과 슬리퍼" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="3" aria-label="2층 사진 4"><img src="stay2-c.jpg" alt="2층 대나무 문과 벽조명" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="4" aria-label="2층 사진 5"><img src="stay2-d.jpg" alt="2층 욕실 — 샤워부스와 세면대" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="1" aria-label="2F · STAY 2 사진 2"><img src="stay2-a.jpg" alt="대나무 한지 창과 침대" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="2" aria-label="2F · STAY 2 사진 3"><img src="stay2-b.jpg" alt="계단과 좌식 테이블, 슬리퍼" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="3" aria-label="2F · STAY 2 사진 4"><img src="stay2-c.jpg" alt="대나무 문과 벽조명" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="4" aria-label="2F · STAY 2 사진 5"><img src="stay2-d.jpg" alt="욕실 — 샤워부스와 세면대" loading="lazy"><span class="thumb-more">+16</span></button>
           </div>
         </div>
         <div class="room-body reveal">
@@ -443,20 +455,20 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r2_c3">좌식 티 테이블</span>
             <span class="tag" data-i18n="r2_c4">공용 라운지</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open5">사진 5장 전체 보기</button>
+          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
         </div>
       </article>
 
-      <article class="room" data-room="3F · STAY 3" data-photos="stay3-main.jpg|stay3-a.jpg|stay3-b.jpg|stay3-c.jpg|stay3-d.jpg">
+      <article class="room" data-room="3F · STAY 3" data-key="stay3">
         <div class="room-media reveal">
-          <button class="room-hero" type="button" data-idx="0" aria-label="3F STAY 3 사진 크게 보기">
-            <img class="room-main" src="stay3-main.jpg" alt="3층 STAY 3 — 목조 천장과 침대 2개, 주방" loading="lazy">
+          <button class="room-hero" type="button" data-idx="0" aria-label="3F · STAY 3 사진 1 크게 보기">
+            <img class="room-main" src="stay3-main.jpg" alt="3F · STAY 3 — 목조 천장과 침대 2개, 주방">
           </button>
           <div class="thumbs">
-            <button class="thumb" type="button" data-idx="1" aria-label="3층 사진 2"><img src="stay3-a.jpg" alt="3층 침대 2개와 원형 벽조명" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="2" aria-label="3층 사진 3"><img src="stay3-b.jpg" alt="3층 창가 티 테이블과 주전자" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="3" aria-label="3층 사진 4"><img src="stay3-c.jpg" alt="3층 다이닝과 TV, 주방" loading="lazy"></button>
-            <button class="thumb" type="button" data-idx="4" aria-label="3층 사진 5"><img src="stay3-d.jpg" alt="3층 티 세트 클로즈업" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="1" aria-label="3F · STAY 3 사진 2"><img src="stay3-a.jpg" alt="침대 2개와 원형 벽조명" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="2" aria-label="3F · STAY 3 사진 3"><img src="stay3-b.jpg" alt="창가 티 테이블 — 주전자와 찻잔" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="3" aria-label="3F · STAY 3 사진 4"><img src="stay3-c.jpg" alt="다이닝과 TV, 주방" loading="lazy"></button>
+            <button class="thumb" type="button" data-idx="4" aria-label="3F · STAY 3 사진 5"><img src="stay3-d.jpg" alt="티 세트 클로즈업" loading="lazy"><span class="thumb-more">+16</span></button>
           </div>
         </div>
         <div class="room-body reveal">
@@ -470,7 +482,7 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r3_c3">창가 티 테이블</span>
             <span class="tag" data-i18n="r3_c4">가장 조용한 층</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open5">사진 5장 전체 보기</button>
+          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
         </div>
       </article>
 
@@ -537,6 +549,15 @@ ul{padding:0;list-style:none}
         <p class="kicker">LOCATION</p>
         <h2 class="h2" data-i18n="loc_h">오시는 길</h2>
       </div>
+      <figure class="route-fig reveal">
+        <button class="route-hero" type="button" data-gallery="route" aria-label="오시는 길 지도 크게 보기">
+          <img src="route-map.jpg" alt="비원스테이 오시는 길 지도 — 공항버스 6001 베이튼호텔(02712)에서 오는 길, 지하철 5호선 동대문역사문화공원역 6번 출구에서 오는 길, 인천공항 갈 때 타는 6001 퇴계로6가(02206) 정류장" width="1500" height="1000">
+        </button>
+        <div class="route-bar">
+          <a class="route-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=37.563705,127.002135&amp;travelmode=walking" target="_blank" rel="noopener" data-i18n="route_btn">구글 지도 도보 길찾기</a>
+          <span class="route-note" data-i18n="route_cap">지도를 누르면 크게 볼 수 있습니다 · 베이튼호텔·동대문역사문화공원역에서 오는 길, 인천공항 갈 때 타는 버스 정류장</span>
+        </div>
+      </figure>
       <div class="loc-grid">
         <div class="reveal">
           <div class="addr">
@@ -554,7 +575,7 @@ ul{padding:0;list-style:none}
           </div>
           <dl class="tr-list">
             <div class="tr"><dt data-i18n="tr1_k">지하철</dt><dd data-i18n="tr1_d">동대문역사문화공원역(2·4·5호선) 도보 5분 · 을지로4가역(2·5호선) 도보 7분 · 충무로역(3·4호선) 도보 10분 이내</dd></div>
-            <div class="tr"><dt data-i18n="tr2_k">공항버스</dt><dd data-i18n="tr2_d">6001번 · 베이튼호텔(02712) 하차 후 도보 5분</dd></div>
+            <div class="tr"><dt data-i18n="tr2_k">공항버스</dt><dd data-i18n="tr2_d">인천공항 → 비원스테이: 6001번 · 베이튼호텔(02712) 하차 후 도보 5분 / 비원스테이 → 인천공항: 6001번 · 퇴계로6가(02206) 승차</dd></div>
             <div class="tr"><dt data-i18n="tr3_k">주차</dt><dd data-i18n="tr3_d">전용 주차장이 없습니다. 묵정어린이공원 공영주차장을 이용해 주세요.</dd></div>
             <div class="tr"><dt data-i18n="tr4_k">주변</dt><dd data-i18n="tr4_d">광장시장 도보 10분 · DDP 5분 · 명동 12분 · 인사동 17분</dd></div>
           </dl>
@@ -639,7 +660,7 @@ var I18N = {
     hl3_t: "혼자서도 편한 체크인", hl3_d: "현관 QR로 비대면 체크인, 객실마다 개별 초고속 Wi-Fi. 늦은 도착은 문자로 미리 알려 주세요.",
     rooms_h: "세 개의 층, 세 가지 결",
     rooms_lead: "각 층은 작은 집 한 채처럼 쓰입니다. 사진을 누르면 크게 볼 수 있습니다.",
-    rooms_open: "사진 6장 전체 보기", rooms_open5: "사진 5장 전체 보기",
+    rooms_open20: "사진 20장 전체 보기",
     r1_t: "1층 · 8인실", r1_s: "최대 8인 · 퀸 침대 4개",
     r1_d: "둥근 한지 천장등 아래 벙크 베드와 긴 다이닝 테이블, 간이 주방과 세탁·건조기가 함께 있습니다. 여럿이 오래 머무는 층.",
     r1_c1: "원형 한지 조명", r1_c2: "퀸 침대 4", r1_c3: "대형 다이닝", r1_c4: "세탁·건조기", r1_c5: "간이 주방",
@@ -663,14 +684,15 @@ var I18N = {
     loc_h: "오시는 길",
     copy_addr: "주소 복사", copied: "복사되었습니다",
     tr1_k: "지하철", tr1_d: "동대문역사문화공원역(2·4·5호선) 도보 5분 · 을지로4가역(2·5호선) 도보 7분 · 충무로역(3·4호선) 도보 10분 이내",
-    tr2_k: "공항버스", tr2_d: "6001번 · 베이튼호텔(02712) 하차 후 도보 5분",
+    tr2_k: "공항버스", tr2_d: "인천공항 → 비원스테이: 6001번 · 베이튼호텔(02712) 하차 후 도보 5분 / 비원스테이 → 인천공항: 6001번 · 퇴계로6가(02206) 승차",
     tr3_k: "주차", tr3_d: "전용 주차장이 없습니다. 묵정어린이공원 공영주차장을 이용해 주세요.",
     tr4_k: "주변", tr4_d: "광장시장 도보 10분 · DDP 5분 · 명동 12분 · 인사동 17분",
     loc_note: "골목 안쪽에 있어 처음 오실 때는 지도 앱의 도보 길찾기를 권합니다.",
     loc_cap: "골목 끝, BIWON 간판이 보이면 도착입니다.",
     ft_tag: "서울 중구 오장동, 도심 속 고요한 한옥 호스텔.<br>2026년 12월 중순 오픈.",
     ft_h1: "찾아오시는 길", ft_h2: "둘러보기", ft_sms: "문자 전용",
-    ft_biz: "사업자등록번호", ft_rights: "모든 권리 보유."
+    ft_biz: "사업자등록번호", ft_rights: "모든 권리 보유.",
+    route_btn: "구글 지도 도보 길찾기", route_cap: "지도를 누르면 크게 볼 수 있습니다 · 베이튼호텔·동대문역사문화공원역에서 오는 길, 인천공항 갈 때 타는 버스 정류장",
   },
   en: {
     title: "BIWON STAY · A hanok hostel in Ojang-dong, Seoul",
@@ -693,7 +715,7 @@ var I18N = {
     hl3_t: "An easy check-in on your own", hl3_d: "Self check-in by QR at the door, high-speed Wi-Fi in every room. Arriving late? Text us in advance.",
     rooms_h: "Three floors, three moods",
     rooms_lead: "Each floor works like a small house of its own. Tap a photo to see it larger.",
-    rooms_open: "See all 6 photos", rooms_open5: "See all 5 photos",
+    rooms_open20: "View all 20 photos",
     r1_t: "1F · Sleeps 8", r1_s: "Up to 8 guests · 4 queen beds",
     r1_d: "Under a round hanji ceiling light: bunk beds, a long dining table, a kitchenette and a washer-dryer. The floor for a group staying a while.",
     r1_c1: "Round hanji light", r1_c2: "4 queen beds", r1_c3: "Long dining table", r1_c4: "Washer &amp; dryer", r1_c5: "Kitchenette",
@@ -717,14 +739,15 @@ var I18N = {
     loc_h: "Getting here",
     copy_addr: "Copy address", copied: "Copied",
     tr1_k: "Subway", tr1_d: "Dongdaemun History &amp; Culture Park Stn (Line 2·4·5) 5 min walk · Euljiro 4-ga Stn (Line 2·5) 7 min · Chungmuro Stn (Line 3·4) within 10 min",
-    tr2_k: "Airport bus", tr2_d: "No. 6001 · get off at Baiton Hotel (02712), 5 min walk",
+    tr2_k: "Airport bus", tr2_d: "Incheon Airport → BIWON STAY: bus 6001, get off at Baiton Hotel (02712), 5 min walk / BIWON STAY → Incheon Airport: bus 6001, board at Toegye-ro 6-ga (02206)",
     tr3_k: "Parking", tr3_d: "No on-site parking. Please use the public car park at Mukjeong Children's Park.",
     tr4_k: "Nearby", tr4_d: "Gwangjang Market 10 min walk · DDP 5 min · Myeongdong 12 min · Insadong 17 min",
     loc_note: "The house sits inside an alley — walking directions in a map app work best the first time.",
     loc_cap: "At the end of the alley, look for the BIWON sign.",
     ft_tag: "A quiet hanok hostel in Ojang-dong, central Seoul.<br>Opening mid-December 2026.",
     ft_h1: "Find us", ft_h2: "Explore", ft_sms: "text only",
-    ft_biz: "Business registration no.", ft_rights: "All rights reserved."
+    ft_biz: "Business registration no.", ft_rights: "All rights reserved.",
+    route_btn: "Walking directions on Google Maps", route_cap: "Tap the map to zoom · routes from Baiton Hotel and DDP Station, plus the stop for the Incheon Airport bus",
   },
   zh: {
     title: "BIWON STAY 秘苑 · 首尔五壮洞韩屋旅舍",
@@ -747,7 +770,7 @@ var I18N = {
     hl3_t: "一个人也能轻松入住", hl3_d: "玄关扫码自助入住，每间客房独立高速 Wi-Fi。晚到请提前发短信告知。",
     rooms_h: "三层，三种气息",
     rooms_lead: "每层都像一栋独立的小屋。点击照片可放大。",
-    rooms_open: "查看全部6张照片", rooms_open5: "查看全部5张照片",
+    rooms_open20: "查看全部 20 张照片",
     r1_t: "一楼 · 8人", r1_s: "最多8人 · 4张大床",
     r1_d: "圆形韩纸顶灯下，上下铺、长餐桌、简易厨房与洗烘一体机。适合多人长住的一层。",
     r1_c1: "圆形韩纸灯", r1_c2: "4张大床", r1_c3: "长餐桌", r1_c4: "洗烘一体机", r1_c5: "简易厨房",
@@ -771,14 +794,15 @@ var I18N = {
     loc_h: "交通指南",
     copy_addr: "复制地址", copied: "已复制",
     tr1_k: "地铁", tr1_d: "东大门历史文化公园站(2·4·5号线) 步行5分钟 · 乙支路4街站(2·5号线) 步行7分钟 · 忠武路站(3·4号线) 步行10分钟内",
-    tr2_k: "机场巴士", tr2_d: "6001路 · 在 Baiton 酒店(02712) 下车，步行5分钟",
+    tr2_k: "机场巴士", tr2_d: "仁川机场 → BIWON STAY：6001路，在 Baiton 酒店(02712)下车后步行5分钟 / BIWON STAY → 仁川机场：6001路，在退溪路6街(02206)上车",
     tr3_k: "停车", tr3_d: "无专用停车场，请使用墨井儿童公园公营停车场。",
     tr4_k: "周边", tr4_d: "广藏市场步行10分钟 · DDP 5分钟 · 明洞12分钟 · 仁寺洞17分钟",
     loc_note: "位于小巷内，第一次前来建议使用地图应用的步行导航。",
     loc_cap: "走到巷子尽头，看到 BIWON 招牌就到了。",
     ft_tag: "首尔中区五壮洞，安静的韩屋旅舍。<br>2026年12月中旬开业。",
     ft_h1: "地址", ft_h2: "浏览", ft_sms: "仅限短信",
-    ft_biz: "营业执照号", ft_rights: "保留所有权利。"
+    ft_biz: "营业执照号", ft_rights: "保留所有权利。",
+    route_btn: "在谷歌地图查看步行路线", route_cap: "点击地图可放大 · 从 Baiton 酒店、东大门历史文化公园站前来的路线，以及开往仁川机场的公交站",
   },
   ja: {
     title: "BIWON STAY · ソウル・オジャンドンの韓屋ホステル",
@@ -801,7 +825,7 @@ var I18N = {
     hl3_t: "ひとりでも安心のチェックイン", hl3_d: "玄関QRでセルフチェックイン、各部屋に高速Wi-Fi。遅い到着は事前にSMSでお知らせください。",
     rooms_h: "3つのフロア、3つの表情",
     rooms_lead: "各フロアは小さな一軒家のように使えます。写真をタップすると拡大できます。",
-    rooms_open: "写真6枚をすべて見る", rooms_open5: "写真5枚をすべて見る",
+    rooms_open20: "写真20枚をすべて見る",
     r1_t: "1階 · 8名", r1_s: "最大8名 · クイーンベッド4台",
     r1_d: "丸い韓紙の天井灯の下に、2段ベッド、長いダイニングテーブル、簡易キッチン、洗濯乾燥機。しばらく滞在するグループに。",
     r1_c1: "丸い韓紙の灯り", r1_c2: "クイーン4台", r1_c3: "長いダイニング", r1_c4: "洗濯乾燥機", r1_c5: "簡易キッチン",
@@ -825,14 +849,15 @@ var I18N = {
     loc_h: "アクセス",
     copy_addr: "住所をコピー", copied: "コピーしました",
     tr1_k: "地下鉄", tr1_d: "東大門歴史文化公園駅(2·4·5号線) 徒歩5分 · 乙支路4街駅(2·5号線) 徒歩7分 · 忠武路駅(3·4号線) 徒歩10分以内",
-    tr2_k: "空港バス", tr2_d: "6001番 · ベイトンホテル(02712)下車、徒歩5分",
+    tr2_k: "空港バス", tr2_d: "仁川空港 → BIWON STAY：6001番、ベイトンホテル(02712)下車後 徒歩5分 / BIWON STAY → 仁川空港：6001番、退渓路6街(02206)乗車",
     tr3_k: "駐車場", tr3_d: "専用駐車場はありません。墨井児童公園の公営駐車場をご利用ください。",
     tr4_k: "周辺", tr4_d: "広蔵市場 徒歩10分 · DDP 5分 · 明洞12分 · 仁寺洞17分",
     loc_note: "路地の奥にあります。初めての際は地図アプリの徒歩ルートがおすすめです。",
     loc_cap: "路地の突き当たり、BIWONの看板が見えたら到着です。",
     ft_tag: "ソウル中区オジャンドン、静かな韓屋ホステル。<br>2026年12月中旬オープン。",
     ft_h1: "所在地", ft_h2: "ご案内", ft_sms: "SMSのみ",
-    ft_biz: "事業者登録番号", ft_rights: "All rights reserved."
+    ft_biz: "事業者登録番号", ft_rights: "All rights reserved.",
+    route_btn: "Google マップで徒歩ルート", route_cap: "地図をタップすると拡大できます · ベイトンホテル・東大門歴史文化公園駅からの道と、仁川空港行きバス停",
   }
 };
 
@@ -866,6 +891,7 @@ function applyLang(lang){
     btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-lang") === lang ? "true" : "false");
   }
   try { localStorage.setItem(STORE_KEY, lang); } catch(e){}
+  if (typeof window.refreshLb === "function") window.refreshLb();
 }
 applyLang(getLang());
 var langBtns = document.querySelectorAll(".lang-btn");
@@ -895,45 +921,139 @@ if ("IntersectionObserver" in window){
 }
 
 /* room galleries + lightbox */
+var GALLERIES = {
+  stay1: { label: "1F · STAY 1", photos: [
+    ["stay1-main.jpg", "원형 한지 조명과 벙크 베드, 주방", "Round hanji light, bunk beds and kitchen", "圆形韩纸灯、双层床与厨房", "丸い韓紙の灯りと2段ベッド、キッチン"],
+    ["stay1-a.jpg", "벙크 베드와 화장대", "Bunk beds and vanity", "双层床与化妆台", "2段ベッドと化粧台"],
+    ["stay1-b.jpg", "벙크 베드 두 개와 다이닝", "Two bunk beds and the dining table", "两张双层床与餐桌", "2段ベッド2台とダイニング"],
+    ["stay1-c.jpg", "조식 세팅을 차린 다이닝 테이블", "Dining table set for breakfast", "摆好早餐的餐桌", "朝食を並べたダイニングテーブル"],
+    ["stay1-d.jpg", "캡슐커피 스탠드와 카누 커피머신", "Capsule coffee stand and Canu machine", "胶囊咖啡架与 Canu 咖啡机", "カプセルコーヒーとCANUコーヒーマシン"],
+    ["stay1-e.jpg", "주방 — 전자레인지·싱크·세탁기", "Kitchen — microwave, sink and washer", "厨房——微波炉、水槽、洗衣机", "キッチン — 電子レンジ・シンク・洗濯機"],
+    ["stay1-07.jpg", "벙크 베드 두 개와 벽조명", "Two bunk beds with wall lights", "两张双层床与壁灯", "2段ベッド2台と壁灯"],
+    ["stay1-08.jpg", "주방과 벙크 베드 전경", "Room view with kitchen and bunk beds", "厨房与双层床全景", "キッチンと2段ベッドの全景"],
+    ["stay1-09.jpg", "원형 한지 천장등", "Round hanji ceiling light", "圆形韩纸吊灯", "丸い韓紙の天井灯"],
+    ["stay1-10.jpg", "벙크 상부 침구와 난간", "Upper bunk bedding and rail", "上铺床品与护栏", "上段の寝具と手すり"],
+    ["stay1-11.jpg", "벙크 하부 침대와 우드 틈", "Lower bunk bed in the wood alcove", "下层床与木壁龛", "下段ベッドと木のニッチ"],
+    ["stay1-12.jpg", "고가구와 분재가 놓인 침대 옆", "Antique cabinet and bonsai by the bed", "床边的古家具与盆景", "ベッド脇の古家具と盆栽"],
+    ["stay1-13.jpg", "와인잔 걸이와 오렌지 타일 벽", "Wine glass rack and orange tile wall", "高脚杯架与橙色瓷砖墙", "ワイングラス掛けとオレンジタイルの壁"],
+    ["stay1-14.jpg", "우드 수납장 사이의 드럼세탁기", "Drum washer between the wood cabinets", "木柜之间的滚筒洗衣机", "木製収納の間のドラム洗濯機"],
+    ["stay1-15.jpg", "화장대와 세면 공간", "Vanity and wash area", "化妆台与洗漱区", "化粧台と洗面スペース"],
+    ["stay1-16.jpg", "욕실 — 변기와 세면대", "Bathroom — toilet and sink", "浴室——马桶与洗手台", "浴室 — トイレと洗面台"],
+    ["stay1-17.jpg", "샤워부스와 수건 선반", "Shower booth and towel shelf", "淋浴间与毛巾架", "シャワーブースとタオル棚"],
+    ["stay1-18.jpg", "수건 바구니", "Towel baskets", "毛巾篮", "タオルバスケット"],
+    ["stay1-19.jpg", "스팀다리미·고데기·헤어드라이기", "Steam iron, hair iron and dryer", "蒸汽熨斗、卷发棒、吹风机", "スチームアイロン・ヘアアイロン・ドライヤー"],
+    ["stay1-20.jpg", "STAY 1 도어 사인", "STAY 1 door sign", "STAY 1 门牌", "STAY 1 のドアサイン"],
+  ]},
+  stay2: { label: "2F · STAY 2", photos: [
+    ["stay2-main.jpg", "대나무 한지 창과 좌식 테이블 조식", "Bamboo hanji window and low table set for breakfast", "竹纹韩纸窗与矮桌早餐", "竹の韓紙窓と座卓の朝食"],
+    ["stay2-a.jpg", "대나무 한지 창과 침대", "Bamboo hanji window and bed", "竹纹韩纸窗与床", "竹の韓紙窓とベッド"],
+    ["stay2-b.jpg", "계단과 좌식 테이블, 슬리퍼", "Stairs, low table and slippers", "楼梯、矮桌与拖鞋", "階段と座卓、スリッパ"],
+    ["stay2-c.jpg", "대나무 문과 벽조명", "Bamboo door and wall light", "竹门与壁灯", "竹の扉と壁灯"],
+    ["stay2-d.jpg", "욕실 — 샤워부스와 세면대", "Bathroom — shower booth and sink", "浴室——淋浴间与洗手台", "浴室 — シャワーブースと洗面台"],
+    ["stay2-06.jpg", "벙크 베드와 대나무 창", "Bunk bed and bamboo window", "双层床与竹窗", "2段ベッドと竹の窓"],
+    ["stay2-07.jpg", "다이닝과 침대, 대나무 창", "Dining, bed and bamboo window", "餐桌、床与竹窗", "ダイニングとベッド、竹の窓"],
+    ["stay2-08.jpg", "아치 헤드보드와 벽조명", "Arched headboard and wall light", "拱形床头与壁灯", "アーチ型ヘッドボードと壁灯"],
+    ["stay2-09.jpg", "벙크 하부 침대와 대나무 창", "Lower bunk and bamboo window", "下层床与竹窗", "下段ベッドと竹の窓"],
+    ["stay2-10.jpg", "벙크 상부에서 내려다본 객실", "Room seen from the upper bunk", "从上铺俯瞰房间", "上段から見下ろす客室"],
+    ["stay2-11.jpg", "대나무 창과 휘어진 벽", "Bamboo window and curved wall", "竹窗与弧形墙", "竹の窓と曲線の壁"],
+    ["stay2-12.jpg", "벙크 베드와 계단", "Bunk bed and stairs", "双层床与楼梯", "2段ベッドと階段"],
+    ["stay2-13.jpg", "캡슐커피와 카누 정수기", "Capsule coffee and Canu water purifier", "胶囊咖啡与 Canu 净水器", "カプセルコーヒーとCANU浄水器"],
+    ["stay2-14.jpg", "드럼세탁기", "Drum washer", "滚筒洗衣机", "ドラム洗濯機"],
+    ["stay2-15.jpg", "수건 바구니", "Towel basket", "毛巾篮", "タオルバスケット"],
+    ["stay2-16.jpg", "욕실 — 변기와 세면대", "Bathroom — toilet and sink", "浴室——马桶与洗手台", "浴室 — トイレと洗面台"],
+    ["stay2-17.jpg", "세면대와 거울, 샤워부스", "Sink, mirror and shower booth", "洗手台、镜子与淋浴间", "洗面台と鏡、シャワーブース"],
+    ["stay2-18.jpg", "파우더룸 — 3면 거울과 스툴", "Powder room — three-way mirror and stools", "化妆间——三面镜与凳子", "パウダールーム — 三面鏡とスツール"],
+    ["stay2-19.jpg", "슬리퍼 수납 선반", "Slipper shelf", "拖鞋收纳架", "スリッパ収納棚"],
+    ["stay2-20.jpg", "STAY 2 도어 사인", "STAY 2 door sign", "STAY 2 门牌", "STAY 2 のドアサイン"],
+  ]},
+  stay3: { label: "3F · STAY 3", photos: [
+    ["stay3-main.jpg", "목조 천장과 침대 2개, 주방", "Wood ceiling, two beds and kitchen", "木制天花板、两张床与厨房", "木の天井とベッド2台、キッチン"],
+    ["stay3-a.jpg", "침대 2개와 원형 벽조명", "Two beds and round wall lights", "两张床与圆形壁灯", "ベッド2台と丸い壁灯"],
+    ["stay3-b.jpg", "창가 티 테이블 — 주전자와 찻잔", "Tea table by the window — teapot and cups", "窗边茶桌——茶壶与茶杯", "窓辺のティーテーブル — 急須と湯呑み"],
+    ["stay3-c.jpg", "다이닝과 TV, 주방", "Dining, TV and kitchen", "餐桌、电视与厨房", "ダイニングとテレビ、キッチン"],
+    ["stay3-d.jpg", "티 세트 클로즈업", "Tea set close-up", "茶具特写", "ティーセットのクローズアップ"],
+    ["stay3-06.jpg", "침대 2개와 창, 원목 벽", "Two beds, window and wood wall", "两张床、窗与木墙", "ベッド2台と窓、木の壁"],
+    ["stay3-07.jpg", "침대와 한지 파티션, 창", "Bed, hanji partition and window", "床、韩纸隔断与窗", "ベッドと韓紙パーティション、窓"],
+    ["stay3-08.jpg", "목조 헤드보드와 벽조명", "Wood headboard and wall light", "木质床头与壁灯", "木のヘッドボードと壁灯"],
+    ["stay3-09.jpg", "원형 아치 조명", "Round arch light", "圆形拱形灯", "丸いアーチ照明"],
+    ["stay3-10.jpg", "조식 세팅과 침대, 파티션", "Breakfast setting, beds and partition", "早餐、床与隔断", "朝食とベッド、パーティション"],
+    ["stay3-11.jpg", "창가 다이닝 테이블", "Dining table by the window", "窗边餐桌", "窓辺のダイニングテーブル"],
+    ["stay3-12.jpg", "다이닝과 화장대", "Dining and vanity", "餐桌与化妆台", "ダイニングと化粧台"],
+    ["stay3-13.jpg", "화장대 — 3면 거울", "Vanity — three-way mirror", "化妆台——三面镜", "化粧台 — 三面鏡"],
+    ["stay3-14.jpg", "주방과 세탁기, 복도", "Kitchen, washer and corridor", "厨房、洗衣机与走廊", "キッチンと洗濯機、廊下"],
+    ["stay3-15.jpg", "욕실 — 세면대와 거울", "Bathroom — sink and mirror", "浴室——洗手台与镜子", "浴室 — 洗面台と鏡"],
+    ["stay3-16.jpg", "샤워부스와 어메니티", "Shower booth and amenities", "淋浴间与备品", "シャワーブースとアメニティ"],
+    ["stay3-17.jpg", "욕실 — 변기와 세면대", "Bathroom — toilet and sink", "浴室——马桶与洗手台", "浴室 — トイレと洗面台"],
+    ["stay3-18.jpg", "수건 바구니", "Towel basket", "毛巾篮", "タオルバスケット"],
+    ["stay3-19.jpg", "캡슐커피와 카누 정수기", "Capsule coffee and Canu water purifier", "胶囊咖啡与 Canu 净水器", "カプセルコーヒーとCANU浄水器"],
+    ["stay3-20.jpg", "복도 안내 사인", "Corridor signage", "走廊指示牌", "廊下のサイン"],
+  ]},
+  route: { label: "", photos: [["route-map.jpg", "지도를 누르면 크게 볼 수 있습니다 · 베이튼호텔·동대문역사문화공원역에서 오는 길, 인천공항 갈 때 타는 버스 정류장", "Tap the map to zoom · routes from Baiton Hotel and DDP Station, plus the stop for the Incheon Airport bus", "点击地图可放大 · 从 Baiton 酒店、东大门历史文化公园站前来的路线，以及开往仁川机场的公交站", "地図をタップすると拡大できます · ベイトンホテル・東大門歴史文化公園駅からの道と、仁川空港行きバス停"]]}
+};
+
+var LANG_SLOT = { ko: 1, en: 2, zh: 3, ja: 4 };
+function curLang(){ var l = document.documentElement.lang; return LANG_SLOT[l] ? l : "ko"; }
+function capOf(gal, i){
+  var p = gal.photos[i];
+  return p[LANG_SLOT[curLang()]] || p[1];
+}
+
+var IMG_BASE = "";
 var lb = document.getElementById("lb");
 var lbImg = document.getElementById("lb-img");
 var lbCap = document.getElementById("lb-cap");
-var curList = [];
+var curGal = null;
 var curIdx = 0;
-var curLabel = "";
 
-function openLb(list, idx, label){
-  curList = list; curIdx = idx; curLabel = label;
-  lbImg.src = "" + curList[curIdx];
-  lbImg.alt = label;
-  lbCap.textContent = label + " · " + (curIdx + 1) + " / " + curList.length;
+function renderSlide(){
+  if (!curGal) return;
+  var p = curGal.photos[curIdx];
+  lbImg.src = IMG_BASE + p[0];
+  lbImg.alt = capOf(curGal, curIdx);
+  lbCap.textContent = (curGal.label ? curGal.label + " \u00B7 " : "") + capOf(curGal, curIdx) + "  " + (curIdx + 1) + " / " + curGal.photos.length;
+  var nx = curGal.photos[(curIdx + 1) % curGal.photos.length];
+  var pv = curGal.photos[(curIdx - 1 + curGal.photos.length) % curGal.photos.length];
+  var a = new Image(); a.src = IMG_BASE + nx[0];
+  var b = new Image(); b.src = IMG_BASE + pv[0];
+}
+function openLb(key, idx){
+  curGal = GALLERIES[key]; if (!curGal) return;
+  curIdx = Math.max(0, Math.min(idx || 0, curGal.photos.length - 1));
+  renderSlide();
   lb.classList.add("show");
   document.body.style.overflow = "hidden";
+  document.getElementById("lb-close").focus({ preventScroll: true });
 }
 function closeLb(){
   lb.classList.remove("show");
   document.body.style.overflow = "";
   lbImg.src = "";
+  curGal = null;
 }
 function stepLb(n){
-  curIdx = (curIdx + n + curList.length) % curList.length;
-  lbImg.src = "" + curList[curIdx];
-  lbCap.textContent = curLabel + " · " + (curIdx + 1) + " / " + curList.length;
+  if (!curGal) return;
+  curIdx = (curIdx + n + curGal.photos.length) % curGal.photos.length;
+  renderSlide();
 }
+window.refreshLb = function(){ if (curGal && lb.classList.contains("show")) renderSlide(); };
+
 var rooms = document.querySelectorAll(".room");
 for (var ri = 0; ri < rooms.length; ri++){
   (function(room){
-    var files = room.getAttribute("data-photos").split("|");
-    var label = room.getAttribute("data-room");
+    var key = room.getAttribute("data-key");
     var openers = room.querySelectorAll("[data-idx]");
     for (var oi = 0; oi < openers.length; oi++){
       openers[oi].addEventListener("click", function(){
-        openLb(files, parseInt(this.getAttribute("data-idx"), 10), label);
+        openLb(key, parseInt(this.getAttribute("data-idx"), 10));
       });
     }
     var all = room.querySelector("[data-open-all]");
-    if (all) all.addEventListener("click", function(){ openLb(files, 0, label); });
+    if (all) all.addEventListener("click", function(){ openLb(key, 0); });
   })(rooms[ri]);
+}
+var mapOpeners = document.querySelectorAll("[data-gallery='route']");
+for (var mi = 0; mi < mapOpeners.length; mi++){
+  mapOpeners[mi].addEventListener("click", function(){ openLb("route", 0); });
 }
 document.getElementById("lb-close").addEventListener("click", closeLb);
 document.getElementById("lb-prev").addEventListener("click", function(){ stepLb(-1); });
@@ -945,6 +1065,17 @@ document.addEventListener("keydown", function(e){
   else if (e.key === "ArrowLeft") stepLb(-1);
   else if (e.key === "ArrowRight") stepLb(1);
 });
+var tX = 0, tY = 0;
+lb.addEventListener("touchstart", function(e){
+  if (e.touches.length === 1){ tX = e.touches[0].clientX; tY = e.touches[0].clientY; }
+}, { passive: true });
+lb.addEventListener("touchend", function(e){
+  if (!tX || e.touches.length) return;
+  var dx = e.changedTouches[0].clientX - tX;
+  var dy = e.changedTouches[0].clientY - tY;
+  if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.3) stepLb(dx < 0 ? 1 : -1);
+  tX = 0; tY = 0;
+}, { passive: true });
 
 /* copy address */
 var copyBtn = document.getElementById("copy-btn");

@@ -522,9 +522,13 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
         <a class="map-link alt" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%98%A4%EC%9E%A5%EB%8F%99%20206-13" target="_blank" rel="noopener">🇰🇷 Naver Map</a>
       </div>
       <div class="photo-box" data-zoom="p12_facade.jpg"><img src="p12_facade.jpg" alt="Entrance"></div>
+      <div class="photo-box" data-zoom="route-map.jpg"><img src="route-map.jpg" alt="Walking routes to BIWON STAY"></div>
+      <div class="map-row">
+        <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=37.563705,127.002135&amp;travelmode=walking" target="_blank" rel="noopener">🚶 Walking route</a>
+      </div>
       <div class="row-list">
         <div class="row-item"><strong data-i18n="tr1_t">동대문역사문화공원역 (2·4·5호선)</strong><span data-i18n="tr1_d">도보 약 5분 · 을지로4가역(2·5호선) 도보 7분</span></div>
-        <div class="row-item"><strong data-i18n="tr2_t">공항버스 6001 · 주차</strong><span data-i18n="tr2_d">하차: 베이튼호텔(02712) / 승차: 퇴계로6가 · 전용 주차장 없음(묵정어린이공원 공영주차장 권장)</span></div>
+        <div class="row-item"><strong data-i18n="tr2_t">공항버스 6001 · 주차</strong><span data-i18n="tr2_d">인천공항 → 비원스테이: 6001번 · 베이튼호텔(02712) 하차 후 도보 5분 / 비원스테이 → 인천공항: 6001번 · 퇴계로6가(02206) 승차 · 전용 주차장 없음(묵정어린이공원 공영주차장)</span></div>
         <div class="row-item"><strong data-i18n="tr3_t">주요 스팟 이동</strong><span data-i18n="tr3_d">DDP 5분 · 광장시장 10분 · 명동 12분 · 인사동 17분 · 성수 25분 · 홍대 26분</span></div>
       </div>
     </div>
@@ -596,7 +600,7 @@ const I18N = {
     tooth_t: "칫솔 · 치약 미제공 (지참 필수)", tooth_d: "24시간 온수가 제공됩니다. 정기 청소는 없으며 침구 교체는 필요 시 요청해 주세요.",
     loc_h: "오시는 길 · 교통",
     tr1_t: "동대문역사문화공원역 (2·4·5호선)", tr1_d: "도보 약 5분 · 을지로4가역(2·5호선) 도보 7분",
-    tr2_t: "공항버스 6001 · 주차", tr2_d: "하차: 베이튼호텔(02712) / 승차: 퇴계로6가 · 전용 주차장 없음(묵정어린이공원 공영주차장 권장)",
+    tr2_t: "공항버스 6001 · 주차", tr2_d: "인천공항 → 비원스테이: 6001번 · 베이튼호텔(02712) 하차 후 도보 5분 / 비원스테이 → 인천공항: 6001번 · 퇴계로6가(02206) 승차 · 전용 주차장 없음(묵정어린이공원 공영주차장)",
     tr3_t: "주요 스팟 이동", tr3_d: "DDP 5분 · 광장시장 10분 · 명동 12분 · 인사동 17분 · 성수 25분 · 홍대 26분",
     con_h: "호스트 문의 (문자 · 메신저)", con_d: "예약 플랫폼 메시지, 문자(SMS) 또는 메신저 QR을 눌러 언제든 메시지를 남겨 주세요.",
     btn_sms: "문자(SMS) 문의 번호 (전화 불가 · 문자 전용)",
@@ -631,7 +635,7 @@ const I18N = {
     tooth_t: "Toothbrush & Toothpaste Not Provided", tooth_d: "24/7 hot water available. No daily housekeeping; fresh bedding available upon request.",
     loc_h: "Getting Here · Transit",
     tr1_t: "Dongdaemun History & Culture Park Stn (Line 2·4·5)", tr1_d: "5 min walk · Euljiro 4-ga Stn (Line 2·5) 7 min walk",
-    tr2_t: "Airport Bus 6001 · Parking", tr2_d: "Drop-off: Baiton Hotel (02712) / To Airport: Toegye-ro 6-ga · No on-site parking (Mukjeong Public Parking nearby)",
+    tr2_t: "Airport Bus 6001 · Parking", tr2_d: "Incheon Airport → BIWON STAY: bus 6001, get off at Baiton Hotel (02712), 5 min walk / BIWON STAY → Incheon Airport: bus 6001 at Toegye-ro 6-ga (02206) · No on-site parking (Mukjeong public parking nearby)",
     tr3_t: "Travel Times", tr3_d: "DDP 5m · Gwangjang Market 10m · Myeongdong 12m · Insadong 17m · Seongsu 25m · Hongdae 26m",
     con_h: "Message Host (Chat & Text)", con_d: "Please message us via your booking platform, SMS text, or by scanning any messenger QR below.",
     btn_sms: "SMS Text Only (No voice calls)",
@@ -666,7 +670,7 @@ const I18N = {
     tooth_t: "不提供牙刷和牙膏（请自备）", tooth_d: "24小时供应热水。不提供定期清扫，如需更换床品请联系我们。",
     loc_h: "交通指南",
     tr1_t: "东大门历史文化公园站（2·4·5号线）", tr1_d: "步行约5分钟 · 乙支路4街站(2·5号线) 步行7分钟",
-    tr2_t: "机场巴士 6001 · 停车", tr2_d: "下车：Baiton酒店(02712) / 去机场：退溪路6街 · 无自有停车场（建议墨井公园公营停车场）",
+    tr2_t: "机场巴士 6001 · 停车", tr2_d: "仁川机场 → BIWON STAY：6001路，在 Baiton 酒店(02712)下车后步行5分钟 / BIWON STAY → 仁川机场：6001路，在退溪路6街(02206)上车 · 无自有停车场（墨井公园公营停车场）",
     tr3_t: "主要景点耗时", tr3_d: "DDP 5分 · 广藏市场 10分 · 明洞 12分 · 仁寺洞 17分 · 圣水 25分 · 弘大 26分",
     con_h: "联系房东（微信 · 短信）", con_d: "请通过预订平台、短信或扫描下方二维码发送消息，我们将尽快回复。",
     btn_sms: "短信联系号码 (仅限短信)",
@@ -701,7 +705,7 @@ const I18N = {
     tooth_t: "歯ブラシ・歯磨き粉なし（要持参）", tooth_d: "24時間お湯が出ます。定期清掃はございませんが寝具交換は必要時にお申し付けください。",
     loc_h: "アクセス · 交通",
     tr1_t: "東大門歴史文化公園駅（2·4·5号線）", tr1_d: "徒歩約5分 · 乙支路4街駅(2·5号線) 徒歩7分",
-    tr2_t: "空港バス 6001 · 駐車場", tr2_d: "下車：ベイトンホテル(02712) / 乗車：退渓路6街 · 専用駐車場なし（墨井児童公園公営駐車場推奨）",
+    tr2_t: "空港バス 6001 · 駐車場", tr2_d: "仁川空港 → BIWON STAY：6001番、ベイトンホテル(02712)下車後 徒歩5分 / BIWON STAY → 仁川空港：6001番、退渓路6街(02206)乗車 · 専用駐車場なし（墨井児童公園公営駐車場）",
     tr3_t: "主要スポット所要時間", tr3_d: "DDP 5分 · 広蔵市場 10分 · 明洞 12分 · 仁寺洞 17分 · 聖水 25分 · 弘大 26分",
     con_h: "ホストへのお問合せ（LINE・SMS）", con_d: "予約サイトのメッセージ、SMS、またはLINEなどのQRからお気軽にメッセージをお送りください。",
     btn_sms: "SMSお問合せ番号 (通話不可・メッセージ専用)",
