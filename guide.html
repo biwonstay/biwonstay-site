@@ -284,6 +284,33 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 .sms-lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: var(--mute); }
 .sms-num { font-size: 15px; font-weight: 700; color: var(--ink); margin-top: 2px; user-select: text; -webkit-user-select: text; }
 
+/* Wi-Fi QR & Self Check-in */
+.wifi-card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+  padding: 13px 14px; margin: 10px 0;
+}
+.wifi-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.wifi-ico {
+  flex: 0 0 26px; width: 26px; height: 26px; display: grid; place-items: center;
+  border-radius: 8px; background: rgba(166, 124, 78, 0.13); color: var(--brass);
+}
+.wifi-card .wifi-t { display: block; font-size: 14px; color: var(--ink); margin: 0; }
+.wifi-card p { margin: 0 0 10px; font-size: 12.8px; color: var(--soft); line-height: 1.55; }
+.wifi-card .wifi-note { margin: 9px 0 0; font-size: 12px; color: var(--mute); }
+.checkin-btn {
+  display: flex; width: fit-content; align-items: center; gap: 6px; margin-top: 10px;
+  padding: 9px 13px; border-radius: 10px;
+  background: var(--pine); color: #FFF; font-size: 12.8px; font-weight: 700;
+}
+.checkin-url {
+  margin-top: 7px; font-size: 11.5px; color: var(--mute);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  user-select: text; -webkit-user-select: text;
+}
+@media (prefers-color-scheme: dark) {
+  .checkin-btn { background: var(--pine-soft); }
+}
+
 /* Bottom Concierge Dock */
 .dock {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
@@ -403,8 +430,10 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
         </div>
       </div>
       <div class="note-box">
-        <strong data-i18n="door_t">비대면 셀프 체크인 · 도어락</strong>
-        <span data-i18n="door_d">현관 및 객실 비밀번호는 입실 당일 메시지로 안내됩니다. 단독 3층 건물이며 엘리베이터가 없으니 계단 이용 시 유의해 주세요.</span>
+        <strong data-i18n="door_t">셀프 체크인 (현관 QR · 객실 문까지 열림)</strong>
+        <span data-i18n="door_d">현관 입구의 QR을 휴대폰 카메라로 스캔한 뒤 안내에 따라 진행하면, 건물 입구문과 각 객실 문이 모두 열립니다. 단독 3층 건물이며 엘리베이터가 없으니 계단 이용 시 유의해 주세요.</span>
+        <a class="checkin-btn" href="https://checkin.fillstory.com/ZQW0GGM5" target="_blank" rel="noopener"><span data-i18n="checkin_btn">셀프 체크인 바로 열기</span> →</a>
+        <div class="checkin-url">checkin.fillstory.com/ZQW0GGM5</div>
       </div>
     </div>
 
@@ -468,8 +497,17 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
         <span class="block-kicker">AMENITIES</span>
       </div>
       <div class="photo-box" data-zoom="p7_photo.jpg"><img src="p7_photo.jpg" alt="Amenities"></div>
+      <div class="wifi-card">
+        <div class="wifi-head">
+          <span class="wifi-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3.2v3.2H14z"/><path d="M20.6 14v.01M14 20.6v.01M20.6 20.6v.01M17.3 17.3v.01"/></svg>
+          </span>
+          <strong class="wifi-t" data-i18n="wifi_t">객실 Wi-Fi · QR로 자동 연결</strong>
+        </div>
+        <p data-i18n="wifi_d">각 방(1·2·3층)에 있는 Wi-Fi QR 안내판을 휴대폰 카메라로 찍으시면 비밀번호 입력 없이 자동으로 연결됩니다.</p>
+        <p class="wifi-note" data-i18n="wifi_note">QR이 잘 인식되지 않으면 체크인 안내 메시지를 확인하시거나 문자(+82 10-2450-3558)로 문의해 주세요.</p>
+      </div>
       <div class="row-list">
-        <div class="row-item"><strong data-i18n="wifi_t">개별 초고속 Wi-Fi</strong><span data-i18n="wifi_d">체크인 당일 안내 메시지에서 네트워크와 비밀번호를 확인해 주세요.</span></div>
         <div class="row-item"><strong data-i18n="style_t">생활 · 스타일링 가전 (무료)</strong><span data-i18n="style_d">스팀다리미 · 헤어드라이기 · 고데기 · 세탁·건조 겸용 세탁기 · 천장형 에어컨 · 43인치 Smart TV (퇴실 시 OTT 로그아웃)</span></div>
       </div>
     </div>
@@ -582,7 +620,8 @@ const I18N = {
     f1_t: "1층 · 최대 8인", f1_d: "원형 한지 조명 · 퀸 침대 4개 · 대형 다이닝 · 세탁/건조기",
     f2_t: "2층 · 최대 6인", f2_d: "대나무 한지 조명 · 퀸 침대 3개 · 공용 라운지 · 좌식 테이블",
     f3_t: "3층 · 최대 4인", f3_d: "한지 간살 파티션 · 퀸 침대 2개 · 프라이빗 티 테이블",
-    door_t: "비대면 셀프 체크인 (현관 QR)", door_d: "현관 입구에 있는 QR 코드를 스캔한 뒤 예약번호 또는 이름을 입력하면 문이 열립니다. 단독 3층 건물이며 엘리베이터가 없으니 계단 이용 시 유의해 주세요.",
+    door_t: "셀프 체크인 (현관 QR · 객실 문까지 열림)", door_d: "현관 입구의 QR을 휴대폰 카메라로 스캔한 뒤 안내에 따라 진행하면, 건물 입구문과 각 객실 문이 모두 열립니다. 단독 3층 건물이며 엘리베이터가 없으니 계단 이용 시 유의해 주세요.",
+    checkin_btn: "셀프 체크인 바로 열기",
     rules_h: "이용 규칙 · 체크아웃",
     r1_t: "건물 전체 100% 금연", r1_d: "실내 흡연은 불가합니다.",
     r2_t: "매너 타임 00:00 ~ 07:00", r2_d: "늦은 시간 소음에 유의해 주세요. 파티·외부 방문객 및 반려동물 출입 불가(안내견 예외).",
@@ -592,7 +631,9 @@ const I18N = {
     pur_t: "쿠쿠 무전원 정수기 (정수 전용)", pur_d: "상단 다이얼을 시계 방향으로 돌리면 물이 나오고 반대로 돌리면 잠깁니다. 냉수 기능 없이 정수만 제공됩니다.",
     det_t: "캡슐 세제 사용 순서", det_d: "① 세탁조에 캡슐을 먼저 넣고 → ② 빨래를 넣어주세요. 섬유유연제가 포함돼 있어 타 유연제는 넣지 마세요.",
     am_h: "객실 어메니티 · Wi-Fi",
-    wifi_t: "개별 초고속 Wi-Fi (QR 스캔 연결)", wifi_d: "방마다 전등 스위치 위에 있는 Wi-Fi QR 코드를 휴대폰 카메라로 찍으면 바로 연결됩니다.",
+    wifi_t: "객실 Wi-Fi · QR로 자동 연결",
+    wifi_d: "각 방(1·2·3층)에 있는 Wi-Fi QR 안내판을 휴대폰 카메라로 찍으시면 비밀번호 입력 없이 자동으로 연결됩니다.",
+    wifi_note: "QR이 잘 인식되지 않으면 체크인 안내 메시지를 확인하시거나 문자(+82 10-2450-3558)로 문의해 주세요.",
     style_t: "생활 · 스타일링 가전 (무료)", style_d: "스팀다리미 · 헤어드라이기 · 고데기 · 세탁·건조 겸용 세탁기 · 천장형 에어컨 · 43인치 Smart TV (퇴실 시 OTT 로그아웃)",
     kb_h: "주방 · 욕실 안내",
     kit_t: "주방 이용", kit_d: "간단한 조리·배달 취식 가능(냉장고·전자레인지·인덕션·식기 완비). 생선·고기 굽기, 튀김 등 강한 냄새 조리는 금지이며 퇴실 시 남은 음식은 폐기됩니다.",
@@ -617,7 +658,8 @@ const I18N = {
     f1_t: "1F · Up to 8", f1_d: "Circular hanji light · 4 Queen beds · Large dining · Washer/Dryer",
     f2_t: "2F · Up to 6", f2_d: "Bamboo hanji light · 3 Queen beds · Lounge · Low tea table",
     f3_t: "3F · Up to 4", f3_d: "Hanji lattice partition · 2 Queen beds · Private tea table",
-    door_t: "Self Check-In (Entrance QR)", door_d: "Scan the QR code at the front entrance and enter your reservation number or name to unlock the door. 3-story private building with no elevator — please mind the stairs.",
+    door_t: "Self Check-In (Entrance QR · Your Room Too)", door_d: "Scan the QR at the front entrance with your phone camera and follow the steps — it unlocks both the building entrance and your room door. Private 3-storey building with no elevator, so please mind the stairs.",
+    checkin_btn: "Open self check-in",
     rules_h: "House Rules & Check-Out",
     r1_t: "100% Non-Smoking Building", r1_d: "Smoking indoors is strictly prohibited.",
     r2_t: "Quiet Hours 00:00 ~ 07:00", r2_d: "Please keep noise down at night. No parties, outside visitors, or pets (service animals welcome).",
@@ -627,7 +669,9 @@ const I18N = {
     pur_t: "CUCKOO Non-Electric Purifier (Room-temp)", pur_d: "Turn top dial clockwise for water, counter-clockwise to close. Room-temp purified water only (no cold water).",
     det_t: "Detergent Pod Order", det_d: "① Place 1 pod in the drum first → ② Add laundry. Fabric softener is included; do not add extra.",
     am_h: "Amenities · Wi-Fi",
-    wifi_t: "High-Speed Wi-Fi (QR Scan)", wifi_d: "Scan the Wi-Fi QR code above the light switch in your room with your phone camera to connect automatically.",
+    wifi_t: "In-room Wi-Fi · Connect by QR",
+    wifi_d: "Scan the Wi-Fi QR board in your room (1F / 2F / 3F) with your phone camera and it connects automatically — no password needed.",
+    wifi_note: "If the QR will not read, check the check-in guide message or text us at +82 10-2450-3558.",
     style_t: "Home & Styling Appliances (Free)", style_d: "Steam iron · Hair dryer · Hair straightener · Washer/Dryer · Ceiling A/C · 43\" Smart TV (sign out of OTT at check-out)",
     kb_h: "Kitchen & Bath",
     kit_t: "Kitchen", kit_d: "Light cooking & delivery welcome (fridge, microwave, induction, cookware). No strong-smelling cooking (grilling fish/meat, deep-frying). Leftover fridge food is discarded at check-out.",
@@ -652,7 +696,8 @@ const I18N = {
     f1_t: "1楼 · 最多8人", f1_d: "圆形韩纸顶灯 · 4张大床 · 大型餐桌 · 洗烘一体机",
     f2_t: "2楼 · 最多6人", f2_d: "竹艺韩纸灯 · 3张大床 · 公共休息区 · 矮茶桌",
     f3_t: "3楼 · 最多4人", f3_d: "韩纸格栅隔断 · 2张大床 · 私密茶桌",
-    door_t: "自助入住（玄关二维码）", door_d: "扫描玄关入口处的二维码，输入预订号或姓名即可开门。本建筑为3层独栋且无电梯，上下楼梯请注意安全。",
+    door_t: "自助入住（玄关二维码 · 客房门同样可开）", door_d: "用手机相机扫描玄关入口的二维码并按提示操作，楼栋入口与客房门会同时打开。本建筑为3层独栋且无电梯，请留意楼梯安全。",
+    checkin_btn: "打开自助入住",
     rules_h: "入住规则 · 退房",
     r1_t: "整栋建筑100%禁烟", r1_d: "室内严禁吸烟。",
     r2_t: "安静时段 00:00 ~ 07:00", r2_d: "深夜请保持安静。禁止派对、外部访客及宠物入内（导盲犬除外）。",
@@ -662,7 +707,9 @@ const I18N = {
     pur_t: "福库无电源净水器（仅常温水）", pur_d: "顺时针旋转顶部旋钮出水，逆时针关闭。仅提供常温净水，无冷水功能。",
     det_t: "洗衣凝珠顺序", det_d: "① 先将1颗凝珠放入滚筒 → ② 再放入衣物。已含柔顺剂，请勿另加。",
     am_h: "客房设施 · Wi-Fi",
-    wifi_t: "高速 Wi-Fi（扫码直连）", wifi_d: "用手机相机扫描房间电灯开关上方的 Wi-Fi 二维码即可自动连接。",
+    wifi_t: "客房 Wi-Fi · 扫码自动连接",
+    wifi_d: "用手机相机扫描各客房（1·2·3层）内的 Wi-Fi 二维码牌，无需输入密码即可自动连接。",
+    wifi_note: "二维码不易识别时，请查看入住指引信息，或发送短信至 +82 10-2450-3558 咨询。",
     style_t: "生活与造型家电（免费）", style_d: "挂烫机 · 吹风机 · 卷发棒 · 洗烘一体机 · 吸顶空调 · 43寸智能电视（退房请退出OTT账号）",
     kb_h: "厨房 · 浴室指南",
     kit_t: "厨房使用", kit_d: "可简单料理及外卖就餐（冰箱·微波炉·电磁炉·餐具）。禁止煎鱼烤肉等油烟烹饪，退房时冰箱余食将清理。",
@@ -687,7 +734,8 @@ const I18N = {
     f1_t: "1階 · 最大8名", f1_d: "円形韓紙ライト · クイーンベッド4台 · 大型ダイニング · 洗濯乾燥機",
     f2_t: "2階 · 最大6名", f2_d: "竹製韓紙照明 · クイーンベッド3台 · ラウンジ · 座卓テーブル",
     f3_t: "3階 · 最大4名", f3_d: "韓紙格子パーティション · クイーンベッド2台 · ティーテーブル",
-    door_t: "セルフチェックイン（玄関QR）", door_d: "玄関入口のQRコードを読み取り、予約番号またはお名前を入力するとドアが開きます。3階建て・エレベーターなしのため階段にご注意ください。",
+    door_t: "セルフチェックイン（玄関QR・客室ドアも解錠）", door_d: "玄関入口のQRコードをスマホのカメラで読み取り、案内に従って進むと、建物の入口ドアと客室ドアがまとめて解錠されます。3階建て・エレベーターなしのため階段にご注意ください。",
+    checkin_btn: "セルフチェックインを開く",
     rules_h: "ハウスルール · チェックアウト",
     r1_t: "建物全体 100% 禁煙", r1_d: "室内での喫煙は厳禁です。",
     r2_t: "マナータイム 00:00 ~ 07:00", r2_d: "深夜はお静かにお過ごしください。パーティー・外部訪問客・ペット不可（補助犬除く）。",
@@ -697,7 +745,9 @@ const I18N = {
     pur_t: "CUCKOO 無電源浄水器（常温のみ）", pur_d: "上部ダイヤルを時計回りで水が出て反対で止まります。冷水機能はなく常温の浄水のみです。",
     det_t: "ジェルボールの順番", det_d: "① 先に洗濯槽へジェルボール → ② 洗濯物を投入。柔軟剤入りのため追加不要です。",
     am_h: "客室設備 · Wi-Fi",
-    wifi_t: "高速 Wi-Fi（QRスキャン接続）", wifi_d: "各部屋の照明スイッチ上にある Wi-Fi QRコードをスマホのカメラで読み取ると自動で接続されます。",
+    wifi_t: "客室 Wi-Fi ・ QRで自動接続",
+    wifi_d: "各客室（1・2・3階）の Wi-Fi QR プレートをスマホのカメラで読み取ると、パスワード入力なしで自動で接続されます。",
+    wifi_note: "QRが読み取れない場合はチェックインのご案内メッセージをご確認いただくか、SMS（+82 10-2450-3558）にてお問い合わせください。",
     style_t: "生活・スタイリング家電（無料）", style_d: "スチームアイロン · ドライヤー · ヘアアイロン · 洗濯乾燥機 · 天井エアコン · 43型Smart TV（退室時OTTログアウト）",
     kb_h: "キッチン · 浴室案内",
     kit_t: "キッチン利用", kit_d: "簡単な調理・デリバリー可（冷蔵庫・電子レンジ・IH・食器完備）。焼き魚・焼肉・揚げ物など匂いの強い調理は禁止、冷蔵庫の残り物は処分されます。",
