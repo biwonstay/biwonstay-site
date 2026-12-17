@@ -337,15 +337,16 @@ ul{padding:0;list-style:none}
 .lb-th[aria-current="true"]{opacity:1;border-color:var(--brass-soft)}
 .lb-cap{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:2px clamp(12px,1.8vw,20px) clamp(10px,1.6vw,16px);color:rgba(250,247,242,.62);font-size:11.5px;letter-spacing:.04em;line-height:1.6}
 .lb-cap .cap-t{min-width:0}
+.lb-cap.room .cap-t{color:rgba(250,247,242,.86);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 .lb-cap .cap-n{flex:none;color:var(--brass-soft);letter-spacing:.12em;font-size:10.5px}
 .lb-story{display:flex;flex-direction:column;min-height:0;overflow-y:auto;background:var(--paper);color:var(--ink);padding:clamp(22px,2.5vw,34px) clamp(20px,2.4vw,32px)}
 .lb-badge{align-self:flex-start;font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);border-bottom:1px solid rgba(166,124,78,.55);padding-bottom:4px}
 .lb-title{font-family:var(--serif);font-size:clamp(21px,2.2vw,26px);font-weight:600;line-height:1.38;letter-spacing:-.005em;margin-top:13px}
 .lb-spec{font-size:11.5px;letter-spacing:.05em;color:var(--mute);margin-top:6px}
 .lb-kicker{margin-top:clamp(19px,2.2vw,24px);font-size:9px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
-.lb-now{margin-top:8px;font-size:13.2px;line-height:1.95;color:var(--ink);word-break:keep-all;overflow-wrap:break-word}
 .lb-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:16px}
-.lb-intro{margin-top:8px;margin-bottom:clamp(20px,2.4vw,26px);font-size:12.4px;line-height:1.95;color:var(--soft);word-break:keep-all;overflow-wrap:break-word}
+.lb-story .lb-kicker{border-top:1px solid var(--line);padding-top:14px}
+.lb-intro{margin-top:9px;margin-bottom:clamp(20px,2.4vw,26px);font-size:13.4px;line-height:2.02;color:var(--ink);word-break:keep-all;overflow-wrap:break-word}
 .lb-book{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;position:sticky;bottom:-2px;padding:15px 20px;border-radius:2px;background:var(--brass);color:#fff;font-size:13px;font-weight:700;letter-spacing:.05em;white-space:nowrap;box-shadow:0 12px 30px rgba(166,124,78,.34);transition:background .25s,transform .2s,box-shadow .25s}
 .lb-book:hover{background:#B78A59;transform:translateY(-1px);box-shadow:0 16px 36px rgba(166,124,78,.42)}
 .lb-book[hidden]{display:none}
@@ -454,8 +455,8 @@ ul{padding:0;list-style:none}
           <p class="kicker">ABOUT</p>
           <h2 class="h2" data-i18n="about_h">도심 속, 작은 한옥의 쉼</h2>
           <p class="lede" style="margin-top:22px" data-i18n="about_p1">비원스테이는 서울 중구 오장동, 을지로와 동대문 사이 조용한 골목에 자리한 한옥 호스텔입니다. 층마다 결이 다른 세 개의 객실로 정성껏 꾸몄습니다.</p>
-          <p class="lede" data-i18n="about_p2">둥근 한지 천장등, 대나무 창살, 우드 평상과 소반. 흔한 철제 도미토리가 아니라 한옥의 결을 그대로 살린 프라이빗한 숙소입니다. 1층 8인실, 2층 6인실, 3층 4인실 — 한 층을 통째로 쓰는 구조라 일행끼리 편안히 머무실 수 있습니다.</p>
-          <p class="lede" data-i18n="about_p3">광장시장과 동대문, 명동까지 걸어서 닿는 자리에서 서울을 가볍게 오가세요.</p>
+          <p class="lede" data-i18n="about_p2">둥근 한지 천장등, 대나무 창살, 우드 평상과 소반. 흔한 철제 도미토리가 아니라 한옥의 결을 그대로 살린 프라이빗한 숙소입니다. 1층 8인실, 2층 6인실, 3층 4인실로 나뉘어 있어 가족·친구끼리 내 집처럼 편하게 쉬어 가기 좋습니다.</p>
+          <p class="lede" data-i18n="about_p3">광장시장·동대문·명동을 걸어서 누비고, 조용한 한옥에서 하루를 마무리해 보세요.</p>
         </div>
         <figure class="about-fig reveal">
           <div class="frame"></div>
@@ -513,11 +514,11 @@ ul{padding:0;list-style:none}
             <span class="rc-badge">1F · STAY 1</span>
             <h3 class="rc-title" data-i18n="r1_t">1층 · 8인실</h3>
             <p class="rc-spec" data-i18n="r1_s">최대 8인 · 퀸 침대 4개 · 39㎡</p>
-            <p class="rc-desc" data-i18n="r1_d">둥근 한지 천장등 아래 벙크 베드와 긴 다이닝 테이블, 간이 주방과 세탁·건조기까지. 여럿이 오래 머무는 층.</p>
+            <p class="rc-desc" data-i18n="r1_d">둥근 한지 천장등 아래 벙크 베드와 다이닝 테이블, 간이 주방과 세탁·건조기까지. 여럿이 오래 머무는 층.</p>
             <div class="rc-tags">
               <span class="tag" data-i18n="r1_c1">원형 한지 조명</span>
               <span class="tag" data-i18n="r1_c2">퀸 침대 4</span>
-              <span class="tag" data-i18n="r1_c3">대형 다이닝</span>
+              <span class="tag" data-i18n="r1_c3">다이닝 테이블</span>
               <span class="tag" data-i18n="r1_c4">세탁·건조기</span>
             </div>
             <div class="rc-actions">
@@ -529,7 +530,7 @@ ul{padding:0;list-style:none}
 
         <article class="room-card reveal" data-room="2F · STAY 2" data-key="stay2">
           <button class="rc-media" type="button" data-idx="0" aria-label="2F · STAY 2 사진 20장 보기" data-i18n-aria="aria_r2">
-            <img src="stay2-main.jpg" alt="2F · STAY 2 — 대나무 한지 창과 좌식 테이블 조식" data-i18n-alt="alt_r2" loading="lazy" decoding="async">
+            <img src="stay2-main.jpg" alt="2F · STAY 2 — 대나무 한지 창과 좌식 테이블, 침대가 어우러진 2층 객실" data-i18n-alt="alt_r2" loading="lazy" decoding="async">
             <span class="rc-count"><b>20</b> Photos</span>
           </button>
           <div class="rc-body">
@@ -741,8 +742,6 @@ ul{padding:0;list-style:none}
       <span class="lb-badge" id="lb-badge"></span>
       <h3 class="lb-title" id="lb-title"></h3>
       <p class="lb-spec" id="lb-spec"></p>
-      <p class="lb-kicker" data-i18n="lb_now">지금 보는 사진</p>
-      <p class="lb-now" id="lb-now"></p>
       <div class="lb-tags" id="lb-tags"></div>
       <p class="lb-kicker" data-i18n="lb_story">이 층 이야기</p>
       <p class="lb-intro" id="lb-intro"></p>
@@ -769,8 +768,8 @@ var I18N = {
     fact_l4: "Wi-Fi", fact_v4: "객실별 초고속",
     about_h: "도심 속, 작은 한옥의 쉼",
     about_p1: "비원스테이는 서울 중구 오장동, 을지로와 동대문 사이 조용한 골목에 자리한 한옥 호스텔입니다. 층마다 결이 다른 세 개의 객실로 정성껏 꾸몄습니다.",
-    about_p2: "둥근 한지 천장등, 대나무 창살, 우드 평상과 소반. 흔한 철제 도미토리가 아니라 한옥의 결을 그대로 살린 프라이빗한 숙소입니다. 1층 8인실, 2층 6인실, 3층 4인실 — 한 층을 통째로 쓰는 구조라 일행끼리 편안히 머무실 수 있습니다.",
-    about_p3: "광장시장과 동대문, 명동까지 걸어서 닿는 자리에서 서울을 가볍게 오가세요.",
+    about_p2: "둥근 한지 천장등, 대나무 창살, 우드 평상과 소반. 흔한 철제 도미토리가 아니라 한옥의 결을 그대로 살린 프라이빗한 숙소입니다. 1층 8인실, 2층 6인실, 3층 4인실로 나뉘어 있어 가족·친구끼리 내 집처럼 편하게 쉬어 가기 좋습니다.",
+    about_p3: "광장시장·동대문·명동을 걸어서 누비고, 조용한 한옥에서 하루를 마무리해 보세요.",
     stat_l1: "층, 세 개의 객실", stat_l2: "한 채 최대 인원", stat_l3: "동대문역사문화공원역 도보", stat_l4: "광장시장 도보",
     hl1_t: "한옥의 결을 그대로", hl1_d: "원형 한지 조명, 대나무 창살, 우드 평상. 층마다 다른 조명과 창이 공간의 표정을 만듭니다.",
     hl2_t: "걸어서 닿는 서울", hl2_d: "을지로4가·충무로·동대문역사문화공원역이 도보권. 광장시장 10분, 명동 12분, DDP 5분.",
@@ -778,10 +777,10 @@ var I18N = {
     rooms_h: "세 개의 층, 세 가지 결",
     rooms_lead: "각 층은 작은 집 한 채처럼 쓰입니다. 카드를 누르면 사진 20장과 그 층의 이야기가 함께 열립니다.",
     rooms_open20: "자세히 · 사진 20장", rooms_book: "예약하기",
-    lb_now: "지금 보는 사진", lb_story: "이 층 이야기",
+    lb_story: "이 층 이야기",
     r1_t: "1층 · 8인실", r1_s: "최대 8인 · 퀸 침대 4개 · 39㎡",
-    r1_d: "둥근 한지 천장등 아래 벙크 베드와 긴 다이닝 테이블, 간이 주방과 세탁·건조기까지. 여럿이 오래 머무는 층.",
-    r1_c1: "원형 한지 조명", r1_c2: "퀸 침대 4", r1_c3: "대형 다이닝", r1_c4: "세탁·건조기", r1_c5: "간이 주방",
+    r1_d: "둥근 한지 천장등 아래 벙크 베드와 다이닝 테이블, 간이 주방과 세탁·건조기까지. 여럿이 오래 머무는 층.",
+    r1_c1: "원형 한지 조명", r1_c2: "퀸 침대 4", r1_c3: "다이닝 테이블", r1_c4: "세탁·건조기", r1_c5: "간이 주방",
     r2_t: "2층 · 6인실", r2_s: "최대 6인 · 퀸 침대 3개 · 39㎡",
     r2_d: "대나무 한지 창으로 빛이 스며드는 층. 좌식 테이블에 둘러앉아 차 한 잔 나누기 좋습니다.",
     r2_c1: "대나무 한지 창", r2_c2: "퀸 침대 3", r2_c3: "좌식 티 테이블", r2_c4: "공용 라운지",
@@ -821,7 +820,7 @@ var I18N = {
     alt_night: "밤의 비원스테이 외관, 불 켜진 창과 BIWON 간판",
     alt_hall: "1층 홀의 ROOMS 사인과 벤치",
     alt_r1: "1F · STAY 1 — 원형 한지 조명과 벙크 베드, 주방",
-    alt_r2: "2F · STAY 2 — 대나무 한지 창과 좌식 테이블 조식",
+    alt_r2: "2F · STAY 2 — 대나무 한지 창과 좌식 테이블, 침대가 어우러진 2층 객실",
     alt_r3: "3F · STAY 3 — 목조 천장과 침대 2개, 주방",
     alt_band: "밤에 켜진 비원 BIWON STAY 벽 사인",
     alt_route: "비원스테이 오시는 길 지도 — 공항버스 6001 베이튼호텔(02712)에서 오는 길, 지하철 5호선 동대문역사문화공원역 6번 출구에서 오는 길, 인천공항 갈 때 타는 6001 퇴계로6가(02206) 정류장",
@@ -840,10 +839,10 @@ var I18N = {
     fact_l2: "Capacity", fact_v2: "Up to 18 guests",
     fact_l3: "Check-in", fact_v3: "15:00 · Self check-in",
     fact_l4: "Wi-Fi", fact_v4: "High-speed, each room",
-    about_h: "A small hanok to slow down in",
+    about_h: "A small hanok to rest in",
     about_p1: "BIWON STAY is a hanok hostel in a quiet alley of Ojang-dong, between Euljiro and Dongdaemun in central Seoul. Three guest floors, each with its own grain, have been finished with care.",
-    about_p2: "Round hanji ceiling lights, bamboo lattice windows, raised wooden platforms with low tables — not a row of steel bunk beds, but a private stay that keeps the character of the hanok. The first floor sleeps 8, the second 6, the third 4: you take a whole floor, so your group has room to breathe.",
-    about_p3: "Gwangjang Market, Dongdaemun and Myeongdong are all within walking distance.",
+    about_p2: "Round hanji ceiling lights, bamboo lattice windows, wooden platforms and low tables — not a row of steel bunk beds, but a private stay that keeps the character of the hanok. Divided into an 8-guest first floor, a 6-guest second floor and a 4-guest third floor, it feels like your own home to unwind with family and friends.",
+    about_p3: "Stroll through Gwangjang Market, Dongdaemun and Myeongdong by day, and unwind in a quiet hanok at night.",
     stat_l1: "floors, three rooms", stat_l2: "guests in the whole house", stat_l3: "to Dongdaemun H&amp;C Park Stn on foot", stat_l4: "to Gwangjang Market on foot",
     hl1_t: "The grain of the hanok", hl1_d: "Hanji lights, bamboo lattices, wooden platforms. Every floor has its own light and its own windows.",
     hl2_t: "Seoul on foot", hl2_d: "Euljiro 4-ga, Chungmuro and Dongdaemun stations are a walk away. Gwangjang Market 10 min, Myeongdong 12 min, DDP 5 min.",
@@ -851,10 +850,10 @@ var I18N = {
     rooms_h: "Three floors, three moods",
     rooms_lead: "Each floor works like a small house of its own. Open a card for twenty photos and the story of that floor.",
     rooms_open20: "Details · 20 photos", rooms_book: "Book",
-    lb_book: "Book this room", lb_now: "This photo", lb_story: "About this floor",
+    lb_book: "Book this room", lb_story: "About this floor",
     r1_t: "1F · Sleeps 8", r1_s: "Up to 8 guests · 4 queen beds · 39㎡",
-    r1_d: "Under a round hanji ceiling light: bunk beds, a long dining table, a kitchenette and a washer-dryer. The floor for a group staying a while.",
-    r1_c1: "Round hanji light", r1_c2: "4 queen beds", r1_c3: "Long dining table", r1_c4: "Washer &amp; dryer", r1_c5: "Kitchenette",
+    r1_d: "Under a round hanji ceiling light: bunk beds, a dining table, a kitchenette and a washer-dryer. The floor for a group staying a while.",
+    r1_c1: "Round hanji light", r1_c2: "4 queen beds", r1_c3: "Dining table", r1_c4: "Washer &amp; dryer", r1_c5: "Kitchenette",
     r2_t: "2F · Sleeps 6", r2_s: "Up to 6 guests · 3 queen beds · 39㎡",
     r2_d: "Bamboo light comes through the hanji windows. Sit around the low table with a pot of tea.",
     r2_c1: "Bamboo hanji windows", r2_c2: "3 queen beds", r2_c3: "Low tea table", r2_c4: "Shared lounge",
@@ -895,7 +894,7 @@ var I18N = {
     alt_night: "BIWON STAY at night — lit windows and the BIWON sign",
     alt_hall: "ROOMS sign and bench in the first-floor hall",
     alt_r1: "1F · STAY 1 — round hanji light, bunk beds and kitchen",
-    alt_r2: "2F · STAY 2 — bamboo hanji window and breakfast on the low table",
+    alt_r2: "2F · STAY 2 — a second-floor room with bamboo hanji windows, a low table and a bed",
     alt_r3: "3F · STAY 3 — timber ceiling, two beds and kitchen",
     alt_band: "BIWON STAY wall sign lit at night",
     alt_route: "Map to BIWON STAY — the walk from airport bus 6001 at Baiton Hotel (02712), from Exit 6 of Dongdaemun History &amp; Culture Park Stn (Line 5), and the 6001 stop at Toegye-ro 6-ga (02206) for Incheon Airport",
@@ -916,8 +915,8 @@ var I18N = {
     fact_l4: "Wi-Fi", fact_v4: "每间独立高速",
     about_h: "城市里，一座小韩屋的停留",
     about_p1: "BIWON STAY 位于首尔中区五壮洞，乙支路与东大门之间的一条安静小巷。三个楼层各成一间客房，气质各不相同，皆经悉心打造。",
-    about_p2: "圆形韩纸顶灯、竹格窗、木质平床与矮桌——这里不是成排的铁架床，而是保留韩屋肌理的私密住宿。一楼8人、二楼6人、三楼4人，一层即一间，同行的人可以自在相处。",
-    about_p3: "广藏市场、东大门、明洞都在步行范围内。",
+    about_p2: "圆形韩纸吊灯、竹格窗棂、木质地台与小茶桌——并非千篇一律的铁架青旅床位，而是保留韩屋肌理的私密住宿。一楼8人间、二楼6人间、三楼4人间独立分层，适合家人与朋友像在家一样自在休憩。",
+    about_p3: "白天步行逛遍广藏市场、东大门与明洞，夜晚回到安静的韩屋结束美好一天。",
     stat_l1: "层，三间客房", stat_l2: "整栋最多人数", stat_l3: "步行至东大门历史文化公园站", stat_l4: "步行至广藏市场",
     hl1_t: "保留韩屋的肌理", hl1_d: "圆形韩纸灯、竹格窗、木质平床。每层的灯光与窗户各不相同。",
     hl2_t: "步行可达的首尔", hl2_d: "乙支路4街、忠武路、东大门历史文化公园站皆在步行范围。广藏市场10分钟，明洞12分钟，DDP 5分钟。",
@@ -925,10 +924,10 @@ var I18N = {
     rooms_h: "三层，三种气息",
     rooms_lead: "每层都像一栋独立的小屋。打开卡片可浏览20张照片，并阅读这一层的故事。",
     rooms_open20: "详情 · 20张照片", rooms_book: "预订",
-    lb_book: "预订这间客房", lb_now: "当前照片", lb_story: "这一层的故事",
+    lb_book: "预订这间客房", lb_story: "这一层的故事",
     r1_t: "一楼 · 8人", r1_s: "最多8人 · 4张大床 · 39㎡",
-    r1_d: "圆形韩纸顶灯下，上下铺、长餐桌、简易厨房与洗烘一体机。适合多人长住的一层。",
-    r1_c1: "圆形韩纸灯", r1_c2: "4张大床", r1_c3: "长餐桌", r1_c4: "洗烘一体机", r1_c5: "简易厨房",
+    r1_d: "圆形韩纸顶灯下，上下铺、餐桌、简易厨房与洗烘一体机。适合多人长住的一层。",
+    r1_c1: "圆形韩纸灯", r1_c2: "4张大床", r1_c3: "餐桌", r1_c4: "洗烘一体机", r1_c5: "简易厨房",
     r2_t: "二楼 · 6人", r2_s: "最多6人 · 3张大床 · 39㎡",
     r2_d: "竹影透过韩纸窗洒进来的一层。围坐矮桌喝一杯茶正好。",
     r2_c1: "竹格韩纸窗", r2_c2: "3张大床", r2_c3: "矮茶桌", r2_c4: "公共休息区",
@@ -969,7 +968,7 @@ var I18N = {
     alt_night: "夜里的 BIWON STAY 外观，亮着的窗与 BIWON 招牌",
     alt_hall: "一楼大厅的 ROOMS 指示牌与长凳",
     alt_r1: "1F · STAY 1——圆形韩纸灯、上下铺与厨房",
-    alt_r2: "2F · STAY 2——竹格韩纸窗与矮桌早餐",
+    alt_r2: "2F · STAY 2——竹格韩纸窗、矮桌与床相映的二楼客房",
     alt_r3: "3F · STAY 3——木制天花板、两张床与厨房",
     alt_band: "夜里亮起的秘苑 BIWON STAY 墙面招牌",
     alt_route: "BIWON STAY 交通地图——从机场巴士6001 Baiton酒店(02712)步行前来的路线、地铁5号线东大门历史文化公园站6号出口的路线，以及前往仁川机场的6001退溪路6街(02206)公交站",
@@ -990,8 +989,8 @@ var I18N = {
     fact_l4: "Wi-Fi", fact_v4: "各部屋に高速",
     about_h: "都心に残る、小さな韓屋の滞在",
     about_p1: "BIWON STAY は、ソウル中区オジャンドン、乙支路と東大門のあいだの静かな路地にある韓屋ホステルです。フロアごとに表情の異なる3つの客室に、丁寧に仕上げました。",
-    about_p2: "丸い韓紙の天井灯、竹の格子窓、木の平台と低いテーブル。鉄の2段ベッドが並ぶのではなく、韓屋の質感をそのまま残したプライベートな宿です。1階8名、2階6名、3階4名。1フロアをまるごと使うつくりなので、仲間どうしでゆったり過ごせます。",
-    about_p3: "広蔵市場、東大門、明洞へは歩いて行けます。",
+    about_p2: "丸い韓紙の天井灯、竹格子の窓、木製の小上がりとちゃぶ台。ありふれたスチール製ドミトリーではなく、韓屋の質感をそのまま残したプライベートな宿です。1階8名・2階6名・3階4名とフロアごとに分かれており、ご家族やご友人と自宅のようにくつろげます。",
+    about_p3: "広蔵市場・東大門・明洞を歩いて巡り、静かな韓屋で一日の締めくくりを。",
     stat_l1: "フロア、3つの客室", stat_l2: "一棟の最大定員", stat_l3: "東大門歴史文化公園駅まで徒歩", stat_l4: "広蔵市場まで徒歩",
     hl1_t: "韓屋の質感をそのままに", hl1_d: "韓紙の丸い灯り、竹の格子、木の平台。フロアごとに光と窓が違います。",
     hl2_t: "歩いて行けるソウル", hl2_d: "乙支路4街・忠武路・東大門駅は徒歩圏内。広蔵市場10分、明洞12分、DDP5分。",
@@ -999,10 +998,10 @@ var I18N = {
     rooms_h: "3つのフロア、3つの表情",
     rooms_lead: "各フロアは小さな一軒家のように使えます。カードを開くと写真20枚とフロアの物語がご覧いただけます。",
     rooms_open20: "詳細 · 写真20枚", rooms_book: "予約する",
-    lb_book: "この客室を予約する", lb_now: "いま見ている写真", lb_story: "このフロアの話",
+    lb_book: "この客室を予約する", lb_story: "このフロアの話",
     r1_t: "1階 · 8名", r1_s: "最大8名 · クイーンベッド4台 · 39㎡",
-    r1_d: "丸い韓紙の天井灯の下に、2段ベッド、長いダイニングテーブル、簡易キッチン、洗濯乾燥機。しばらく滞在するグループに。",
-    r1_c1: "丸い韓紙の灯り", r1_c2: "クイーン4台", r1_c3: "長いダイニング", r1_c4: "洗濯乾燥機", r1_c5: "簡易キッチン",
+    r1_d: "丸い韓紙の天井灯の下に、2段ベッド、ダイニングテーブル、簡易キッチン、洗濯乾燥機。しばらく滞在するグループに。",
+    r1_c1: "丸い韓紙の灯り", r1_c2: "クイーン4台", r1_c3: "ダイニングテーブル", r1_c4: "洗濯乾燥機", r1_c5: "簡易キッチン",
     r2_t: "2階 · 6名", r2_s: "最大6名 · クイーンベッド3台 · 39㎡",
     r2_d: "韓紙の窓から竹の光が差し込むフロア。座卓を囲んでお茶をどうぞ。",
     r2_c1: "竹の韓紙窓", r2_c2: "クイーン3台", r2_c3: "座卓", r2_c4: "共用ラウンジ",
@@ -1042,7 +1041,7 @@ var I18N = {
     alt_night: "夜のBIWON STAY外観、灯りのともる窓とBIWONの看板",
     alt_hall: "1階ホールのROOMSサインとベンチ",
     alt_r1: "1F · STAY 1 — 丸い韓紙の灯り、2段ベッド、キッチン",
-    alt_r2: "2F · STAY 2 — 竹の韓紙窓と座卓の朝食",
+    alt_r2: "2F · STAY 2 — 竹の韓紙窓と座卓、ベッドが調和する2階の客室",
     alt_r3: "3F · STAY 3 — 木の天井、ベッド2台、キッチン",
     alt_band: "夜に灯る秘苑 BIWON STAYの壁サイン",
     alt_route: "BIWON STAYへの道順地図 — 空港バス6001ベイトンホテル(02712)からの道、地下鉄5号線東大門歴史文化公園駅6番出口からの道、仁川空港へ向かう6001退渓路6街(02206)停留所",
@@ -1146,7 +1145,7 @@ var GALLERIES = {
     ["stay1-20.jpg", "STAY 1 도어 사인", "STAY 1 door sign", "STAY 1 门牌", "STAY 1 のドアサイン"],
   ]},
   stay2: { label: "2F · STAY 2", photos: [
-    ["stay2-main.jpg", "대나무 한지 창과 좌식 테이블 조식", "Bamboo hanji window and low table set for breakfast", "竹纹韩纸窗与矮桌早餐", "竹の韓紙窓と座卓の朝食"],
+    ["stay2-main.jpg", "대나무 한지 창과 좌식 테이블", "Bamboo hanji windows and the low table", "竹格韩纸窗与矮桌", "竹の韓紙窓と座卓"],
     ["stay2-a.jpg", "대나무 한지 창과 침대", "Bamboo hanji window and bed", "竹纹韩纸窗与床", "竹の韓紙窓とベッド"],
     ["stay2-b.jpg", "계단과 좌식 테이블, 슬리퍼", "Stairs, low table and slippers", "楼梯、矮桌与拖鞋", "階段と座卓、スリッパ"],
     ["stay2-c.jpg", "대나무 문과 벽조명", "Bamboo door and wall light", "竹门与壁灯", "竹の扉と壁灯"],
@@ -1192,315 +1191,27 @@ var GALLERIES = {
   route: { label: "", photos: [["route-map.jpg", "지도를 누르면 크게 볼 수 있습니다 · 베이튼호텔·동대문역사문화공원역에서 오는 길, 인천공항 갈 때 타는 버스 정류장", "Tap the map to zoom · routes from Baiton Hotel and DDP Station, plus the stop for the Incheon Airport bus", "点击地图可放大 · 从 Baiton 酒店、东大门历史文化公园站前来的路线，以及开往仁川机场的公交站", "地図をタップすると拡大できます · ベイトンホテル・東大門歴史文化公園駅からの道と、仁川空港行きバス停"]]}
 };
 
-/* room detail — floor story + story for each photo (Korean first; other languages fall back to it) */
+/* room detail — floor story, fixed per floor. Photos change; this text does not. */
 var ROOM_STORY = {
   "stay1": {
-    "ko": {
-      "intro": "1층은 여덟이 함께 쓰는 층입니다. 둥근 한지 천장등 아래 벙크 베드와 긴 다이닝 테이블, 간이 주방과 세탁·건조기가 한 공간에 모여 있습니다. 오래 머무는 일행에게 맞춘, 세 층 가운데 집에 가장 가까운 층.",
-      "photos": {
-        "stay1-main.jpg": "문을 열면 둥근 한지 등이 먼저 사람을 맞습니다. 여덟이 앉아도 넉넉한 다이닝 테이블이 방의 중심을 잡고, 그 너머로 벙크 베드가 가지런히 놓입니다.",
-        "stay1-a.jpg": "벙크 베드 옆의 낮은 화장대. 아침에 한 사람씩 차례로 나와도 서두르지 않도록 거울과 조명을 넉넉히 두었습니다.",
-        "stay1-b.jpg": "마주 보는 두 벙크 베드 사이로 긴 다이닝이 흐릅니다. 잠자리와 이야기 자리가 한 공간에 있어 일행이 자연스레 마주 앉게 됩니다.",
-        "stay1-c.jpg": "긴 테이블에 아침을 차려 봅니다. 광장시장에서 사 온 빵과 커피를 놓아도 자리가 남을 만큼 폭이 넓습니다.",
-        "stay1-d.jpg": "캡슐커피 스탠드와 카누 커피머신. 늦게 도착한 날에도 따뜻한 한 잔은 바로 내릴 수 있게 두었습니다.",
-        "stay1-e.jpg": "간이 주방에는 전자레인지와 싱크, 세탁기가 나란히 있습니다. 짧은 여행도 오래 머무는 여행처럼 편안하도록.",
-        "stay1-07.jpg": "저녁이 되면 벙크마다 벽조명이 하나씩 켜집니다. 사람 수만큼 작은 불이 켜지는 층입니다.",
-        "stay1-08.jpg": "주방 쪽에서 바라본 방. 침대와 식탁, 수납이 한눈에 들어와 여럿이 함께 써도 동선이 엉키지 않습니다.",
-        "stay1-09.jpg": "천장 가운데의 원형 한지 등. 한지를 여러 겹 겹쳐 빛을 부드럽게 만든, 이 층의 표정입니다.",
-        "stay1-10.jpg": "상부 침구와 난간. 오르내릴 때 손이 닿는 곳은 나무로 마감해 두었습니다.",
-        "stay1-11.jpg": "하부 벙크는 나무 벽감 안쪽에 놓아, 누우면 작은 방에 들어온 듯 아늑합니다.",
-        "stay1-12.jpg": "침대 옆 고가구와 분재. 오래된 물건 하나가 공간의 온도를 바꿉니다.",
-        "stay1-13.jpg": "와인잔 걸이와 오렌지 타일. 작은 색 하나가 한옥의 차분함을 깨지 않고 온기를 더합니다.",
-        "stay1-14.jpg": "수납장 사이에 들어앉은 드럼세탁기. 긴 여행의 빨래를 층 안에서 해결할 수 있습니다.",
-        "stay1-15.jpg": "화장대와 세면 공간. 아침 준비가 겹치지 않도록 거울과 조명을 나눠 두었습니다.",
-        "stay1-16.jpg": "욕실의 변기와 세면대. 좁은 공간이지만 손이 닿는 자리는 하나씩 정돈해 두었습니다.",
-        "stay1-17.jpg": "샤워부스와 수건 선반. 수건은 1인당 두 장, 넉넉히 준비합니다.",
-        "stay1-18.jpg": "수건 바구니. 여럿이 쓰는 층이라 같은 자리에 모아 두면 서로 찾기 쉽습니다.",
-        "stay1-19.jpg": "스팀다리미와 고데기, 헤어드라이기. 다음 날 옷매무새까지 챙길 수 있게 한자리에 두었습니다.",
-        "stay1-20.jpg": "문 앞 STAY 1 사인. 층마다 이름을 붙여, 돌아오는 길에 자기 층을 헷갈리지 않게 했습니다."
-      }
-    },
-    "en": {
-      "intro": "The first floor is shared by eight. Under a round hanji ceiling light, bunk beds, a long dining table, a kitchenette and a washer-dryer all gather in one room. Made for a group staying a while — of the three floors, the one that feels most like home.",
-      "photos": {
-        "stay1-main.jpg": "Open the door and the round hanji light greets you first. A dining table wide enough for eight holds the centre of the room, with the bunk beds lined up beyond it.",
-        "stay1-a.jpg": "A low vanity beside the bunks. Plenty of mirror and light, so no one has to hurry in the morning.",
-        "stay1-b.jpg": "A long dining table runs between the two facing bunks. Beds and conversation share one room, so the group sits down together without arranging it.",
-        "stay1-c.jpg": "Breakfast laid out on the long table. Bread and coffee from Gwangjang Market still leave room to spare.",
-        "stay1-d.jpg": "A capsule stand and a KANU coffee machine, so a warm cup is one press away even after a late arrival.",
-        "stay1-e.jpg": "The kitchenette lines up a microwave, a sink and a washer. Even a short trip should feel like a long stay.",
-        "stay1-07.jpg": "In the evening each bunk switches on its own wall light. One small lamp for every person on the floor.",
-        "stay1-08.jpg": "The room seen from the kitchen: beds, table and storage in one view, so a full house never tangles on its way through.",
-        "stay1-09.jpg": "The round hanji lamp at the centre of the ceiling: layers of paper softening the light — this is the floor's face.",
-        "stay1-10.jpg": "Upper bunk bedding and rail. The places your hands land on the way up are finished in wood.",
-        "stay1-11.jpg": "The lower bunk sits inside a wooden alcove, so lying down feels like a small room of your own.",
-        "stay1-12.jpg": "An antique cabinet and a bonsai beside the bed. One old piece changes the temperature of a room.",
-        "stay1-13.jpg": "A wine-glass rack and orange tiles. One small colour warms the calm of the hanok without breaking it.",
-        "stay1-14.jpg": "A drum washer tucked between the cabinets. Laundry from a long trip gets done on your own floor.",
-        "stay1-15.jpg": "Vanity and wash area. Mirrors and lights are split apart so morning routines do not collide.",
-        "stay1-16.jpg": "Toilet and sink in the bathroom. A small space, but everything within reach has its place.",
-        "stay1-17.jpg": "Shower booth and towel shelf. Two towels per guest, generously.",
-        "stay1-18.jpg": "Towel baskets. On a shared floor, one place for them means everyone finds their own.",
-        "stay1-19.jpg": "Steam iron, hair iron, hair dryer — kept together so you are ready for the next day too.",
-        "stay1-20.jpg": "A STAY 1 sign at the door. Each floor has its name, so you never mistake yours on the way back."
-      }
-    },
-    "zh": {
-      "intro": "一楼是八人共用的一层。圆形韩纸吊灯下，上下铺、长餐桌、简易厨房与洗烘一体机都聚在同一个空间里。为久住的一行人而设，是三层之中最像家的一层。",
-      "photos": {
-        "stay1-main.jpg": "推开门，圆形韩纸灯先迎上来。足够八人围坐的长餐桌稳住房间的中心，再往里是整齐排列的上下铺。",
-        "stay1-a.jpg": "上下铺旁的低矮化妆台。镜面与灯光都留足，早上一个接一个也不慌张。",
-        "stay1-b.jpg": "相对的两组上下铺之间，一张长餐桌贯穿过去。睡处与聊天的地方在同一空间，同行的人自然而然就坐到一起。",
-        "stay1-c.jpg": "在长桌上摆一顿早餐。从广藏市场买回的面包和咖啡都放上去，桌子还留着余地。",
-        "stay1-d.jpg": "胶囊咖啡架与 KANU 咖啡机。再晚到，也能马上冲出一杯热的。",
-        "stay1-e.jpg": "简易厨房里微波炉、水槽、洗衣机并排而立。让短暂的旅行也像长住一样从容。",
-        "stay1-07.jpg": "入夜后，每一组上下铺的壁灯各自亮起。这一层，有多少人就有多少盏小灯。",
-        "stay1-08.jpg": "从厨房一侧望向房间。床、餐桌与收纳一眼看尽，多人同住动线也不打结。",
-        "stay1-09.jpg": "天花板中央的圆形韩纸灯。多层韩纸把光柔化，是这一层的表情。",
-        "stay1-10.jpg": "上铺的床品与护栏。上下时手会触到的地方，都用木头收边。",
-        "stay1-11.jpg": "下层床嵌在木质壁龛里，躺下就像进了自己的小房间，格外安稳。",
-        "stay1-12.jpg": "床边的老家具与盆景。一件旧物，就能改变空间的温度。",
-        "stay1-13.jpg": "高脚杯架与橙色瓷砖。一点颜色，不打破韩屋的沉静，只添了暖意。",
-        "stay1-14.jpg": "嵌在收纳柜之间的滚筒洗衣机。长途旅行的衣服，在自己这一层就能洗好。",
-        "stay1-15.jpg": "化妆台与洗漱区。镜子与灯光分开设置，早晨准备不撞在一起。",
-        "stay1-16.jpg": "浴室的马桶与洗手台。空间不大，手能触及的地方都一一归了位。",
-        "stay1-17.jpg": "淋浴间与毛巾架。毛巾每人两条，备得宽裕。",
-        "stay1-18.jpg": "毛巾篮。多人共用的一层，集中放在同一处，彼此都好找。",
-        "stay1-19.jpg": "蒸汽熨斗、卷发棒、吹风机。连第二天的衣装都能一并打点好。",
-        "stay1-20.jpg": "门前的 STAY 1 门牌。每层都有名字，回来时不会走错自己的楼层。"
-      }
-    },
-    "ja": {
-      "intro": "1階は8名で使うフロアです。丸い韓紙の天井灯の下に、2段ベッド、長いダイニングテーブル、簡易キッチン、洗濯乾燥機がひとつの空間に集まっています。長く滞在する仲間に向けた、3フロアのなかでいちばん家に近い階です。",
-      "photos": {
-        "stay1-main.jpg": "ドアを開けると、丸い韓紙の灯りがまず迎えてくれます。8名が座ってもゆとりのあるダイニングテーブルが部屋の中心をつくり、その奥に2段ベッドが整って並びます。",
-        "stay1-a.jpg": "2段ベッドの横の低い化粧台。朝、ひとりずつ順番に使っても急かされないよう、鏡と明かりをゆったりとっています。",
-        "stay1-b.jpg": "向かい合う2台の2段ベッドのあいだを、長いダイニングが流れます。眠る場所と語らう場所がひとつなので、仲間どうし自然と向かい合って座ります。",
-        "stay1-c.jpg": "長いテーブルに朝食を並べてみます。広蔵市場で買ってきたパンとコーヒーを置いても、まだ余白が残る広さです。",
-        "stay1-d.jpg": "カプセルコーヒーのスタンドとKANUのコーヒーマシン。遅く着いた日でも、温かい一杯がすぐに淹れられます。",
-        "stay1-e.jpg": "簡易キッチンには電子レンジ、シンク、洗濯機が並びます。短い旅でも、長く滞在する旅のように楽に。",
-        "stay1-07.jpg": "夕方になると、2段ベッドごとに壁灯がひとつずつ点きます。人の数だけ小さな灯りがともるフロアです。",
-        "stay1-08.jpg": "キッチン側から見た部屋。ベッドもテーブルも収納も一目に入り、何人で使っても動線がもつれません。",
-        "stay1-09.jpg": "天井の中央にある丸い韓紙の灯り。韓紙を幾重にも重ねて光をやわらげた、この階の表情です。",
-        "stay1-10.jpg": "上段の寝具と手すり。上り下りのときに手が触れるところは木で仕上げています。",
-        "stay1-11.jpg": "下段ベッドは木のニッチの奥にあり、横になると小さな個室にいるような落ち着きがあります。",
-        "stay1-12.jpg": "ベッド脇の古い箪笥と盆栽。古いものがひとつあるだけで、空間の温度が変わります。",
-        "stay1-13.jpg": "ワイングラス掛けとオレンジのタイル。小さな色がひとつ、韓屋の静けさを崩さずに温もりを足します。",
-        "stay1-14.jpg": "収納のあいだに収まったドラム洗濯機。長旅の洗濯も、このフロアで済ませられます。",
-        "stay1-15.jpg": "化粧台と洗面スペース。朝の支度が重ならないよう、鏡と明かりを分けて配置しました。",
-        "stay1-16.jpg": "浴室のトイレと洗面台。狭い空間ですが、手の届くところはひとつずつ整えてあります。",
-        "stay1-17.jpg": "シャワーブースとタオル棚。タオルは1名2枚、ゆとりをもってご用意します。",
-        "stay1-18.jpg": "タオルのバスケット。何人もで使う階なので、同じ場所にまとめておくと互いに見つけやすい。",
-        "stay1-19.jpg": "スチームアイロン、ヘアアイロン、ドライヤー。翌日の身支度まで整えられるよう、一か所にまとめました。",
-        "stay1-20.jpg": "ドアのそばのSTAY 1のサイン。フロアごとに名前をつけて、帰り道に自分の階を間違えないように。"
-      }
-    }
+    ko: "최대 8명이 함께 머무는 1층 공간입니다. 은은한 원형 한지 조명 아래 퀸 침대 4개와 다이닝 테이블, 간이 주방, 세탁·건조기가 한 공간에 모여 있어 가족이나 친구들과 집처럼 편하게 머무르기 좋습니다.",
+    en: "The first-floor space is shared by up to 8 guests. Under a soft round hanji light, four queen beds, a dining table, a kitchenette and a washer-dryer sit together in one room, so family or friends can stay as comfortably as at home.",
+    zh: "一楼空间最多可住8人。在柔和的圆形韩纸灯下，四张Queen床、餐桌、简易厨房与洗烘一体机都聚在同一个空间里，适合与家人或朋友像在家一样舒适地同住。",
+    ja: "1階は最大8名でお使いいただける空間です。やわらかな丸い韓紙の灯りの下に、クイーンサイズのベッド4台、ダイニングテーブル、簡易キッチン、洗濯乾燥機がひとつの空間にまとまっており、ご家族やご友人と家のようにくつろいでお過ごしいただけます。"
   },
   "stay2": {
-    "ko": {
-      "intro": "2층은 여섯이 쓰는 층입니다. 대나무 한지 창으로 빛이 체로 걸러지고, 좌식 테이블에 둘러앉아 차를 나누기 좋습니다. 신발을 벗고 앉는 자리가 층 가운데 있는, 세 층 가운데 가장 느린 층.",
-      "photos": {
-        "stay2-main.jpg": "대나무 한지 창으로 빛이 체로 걸러집니다. 좌식 테이블에 아침을 차리면 하루가 한결 느리게 시작됩니다.",
-        "stay2-a.jpg": "창가 침대에 누우면 대나무 결이 천장까지 이어집니다. 빛이 바뀌는 것을 그대로 바라보는 자리.",
-        "stay2-b.jpg": "계단을 오르면 좌식 테이블과 슬리퍼. 신발을 벗고 앉는 자리를 층 한가운데 두었습니다.",
-        "stay2-c.jpg": "대나무 문과 낮은 벽조명. 문을 닫으면 방 하나가 조용히 독립합니다.",
-        "stay2-d.jpg": "욕실의 샤워부스와 세면대. 물기 많은 공간은 밝은 타일로 마감했습니다.",
-        "stay2-06.jpg": "벙크 베드 옆으로 대나무 창이 길게 놓입니다. 잠자리에서도 빛과 바람이 함께 머뭅니다.",
-        "stay2-07.jpg": "다이닝과 침대가 같은 창을 마주 봅니다. 여섯이 앉아도 서로의 자리가 겹치지 않는 배치입니다.",
-        "stay2-08.jpg": "아치형 헤드보드와 벽조명. 곡선 하나로 방의 인상이 부드러워집니다.",
-        "stay2-09.jpg": "하부 벙크에서 올려다본 대나무 창. 아침 햇살이 이 자리에서 가장 먼저 들어옵니다.",
-        "stay2-10.jpg": "상부 벙크에서 내려다본 방. 층의 구조가 한눈에 들어와 처음 온 일행도 금세 익숙해집니다.",
-        "stay2-11.jpg": "휘어진 벽을 따라 대나무 창이 이어집니다. 벽의 굴곡을 감추지 않고 그대로 살렸습니다.",
-        "stay2-12.jpg": "벙크 베드와 계단. 오르내리는 길을 넓게 두어 짐을 들어도 불편하지 않습니다.",
-        "stay2-13.jpg": "캡슐커피와 카누 정수기. 물은 언제나 바로, 커피는 한 잔씩.",
-        "stay2-14.jpg": "드럼세탁기. 층마다 세탁기를 두어 남의 시간을 기다리지 않아도 됩니다.",
-        "stay2-15.jpg": "수건 바구니. 오늘 쓸 수건과 갈아 둘 수건을 나눠 담아 둡니다.",
-        "stay2-16.jpg": "욕실의 변기와 세면대. 좁은 공간일수록 물건 자리를 정해 두었습니다.",
-        "stay2-17.jpg": "세면대와 거울, 샤워부스가 한 줄로 이어집니다. 아침 순서가 자연스레 정해지는 동선입니다.",
-        "stay2-18.jpg": "삼면 거울과 스툴이 있는 파우더룸. 여럿이 함께 준비해도 서로의 자리가 있습니다.",
-        "stay2-19.jpg": "슬리퍼 수납 선반. 층마다 슬리퍼를 두어 맨발의 시간을 편하게 했습니다.",
-        "stay2-20.jpg": "STAY 2 도어 사인. 계단참에서 한 번 더 확인하고 문을 엽니다."
-      }
-    },
-    "en": {
-      "intro": "The second floor is shared by six. Light sifts through bamboo hanji windows, and the low table is made for sitting round with tea. A place to take your shoes off sits at its centre — of the three floors, the slowest.",
-      "photos": {
-        "stay2-main.jpg": "Light sifts through the bamboo hanji window. Set breakfast on the low table and the day starts a little slower.",
-        "stay2-a.jpg": "Lie on the bed by the window and the bamboo grain runs up to the ceiling. A seat for watching the light change.",
-        "stay2-b.jpg": "Up the stairs: a low table and slippers. The place to sit without shoes sits in the middle of the floor.",
-        "stay2-c.jpg": "A bamboo door and a low wall light. Close the door and the room becomes quietly its own.",
-        "stay2-d.jpg": "Shower booth and sink. A wet room, finished in pale tile.",
-        "stay2-06.jpg": "The bamboo window runs long beside the bunks. Light and air stay with you even in bed.",
-        "stay2-07.jpg": "Dining and beds face the same window. Six can sit without anyone's space overlapping.",
-        "stay2-08.jpg": "An arched headboard and wall light. One curve softens the whole room.",
-        "stay2-09.jpg": "The bamboo window seen from the lower bunk. Morning sun arrives here first.",
-        "stay2-10.jpg": "The room from the upper bunk. The whole floor reads at a glance, so newcomers settle in quickly.",
-        "stay2-11.jpg": "The bamboo window follows a curved wall. The bend of the wall kept as it is, not hidden.",
-        "stay2-12.jpg": "Bunks and stairs. The way up is wide enough to carry a bag without trouble.",
-        "stay2-13.jpg": "Capsule coffee and a KANU water purifier. Water always ready, coffee one cup at a time.",
-        "stay2-14.jpg": "A drum washer. One on every floor, so you never wait on someone else's laundry.",
-        "stay2-15.jpg": "Towel baskets. Today's towels and the spares are kept apart.",
-        "stay2-16.jpg": "Toilet and sink. The smaller the room, the more each thing has its place.",
-        "stay2-17.jpg": "Sink, mirror and shower in one line. The morning order sorts itself out along the way.",
-        "stay2-18.jpg": "A powder room with a three-way mirror and stools. Several people can get ready, each with their own place.",
-        "stay2-19.jpg": "A slipper shelf. Slippers on every floor make barefoot time easy.",
-        "stay2-20.jpg": "The STAY 2 door sign. One more check on the landing, then the door."
-      }
-    },
-    "zh": {
-      "intro": "二楼是六人共用的一层。光从竹格韩纸窗滤进来，围坐矮桌喝茶正好。脱鞋而坐的位置在楼层正中，是三层之中最慢的一层。",
-      "photos": {
-        "stay2-main.jpg": "光从竹格韩纸窗滤进来。在矮桌上摆好早餐，一天就开始得慢一些。",
-        "stay2-a.jpg": "躺在窗边的床上，竹纹一直延伸到天花板。是一个可以静静看着光线变化的位子。",
-        "stay2-b.jpg": "走上楼梯，是矮桌与拖鞋。脱鞋入座的位置就在楼层中央。",
-        "stay2-c.jpg": "竹门与低处的壁灯。关上门，整个房间就静静地独立起来。",
-        "stay2-d.jpg": "浴室的淋浴间与洗手台。潮湿的地方用了浅色瓷砖。",
-        "stay2-06.jpg": "上下铺旁长长地展开一扇竹窗。躺着时，光与风也一起停留。",
-        "stay2-07.jpg": "餐桌与床面朝同一扇窗。六人同坐，彼此的位子也不重叠。",
-        "stay2-08.jpg": "拱形床头与壁灯。一道弧线，房间的印象就柔和了。",
-        "stay2-09.jpg": "从下层床仰望竹窗。清晨的阳光最先落在这个位置。",
-        "stay2-10.jpg": "从上铺俯瞰房间。整层的结构一眼看清，初次到访的人也很快熟悉。",
-        "stay2-11.jpg": "竹窗顺着弧形的墙延伸。墙的弯曲没有遮掩，就这样留下。",
-        "stay2-12.jpg": "上下铺与楼梯。上下通道留得宽，提着行李也不费劲。",
-        "stay2-13.jpg": "胶囊咖啡与 KANU 净水器。水随时都有，咖啡一杯一杯来。",
-        "stay2-14.jpg": "滚筒洗衣机。每层各有一台，不必等别人的时间。",
-        "stay2-15.jpg": "毛巾篮。今天要用的与备用更换的分开装好。",
-        "stay2-16.jpg": "浴室的马桶与洗手台。空间越小，越把每件东西的位置定好。",
-        "stay2-17.jpg": "洗手台、镜子、淋浴间连成一线。早晨的顺序自然就排好了。",
-        "stay2-18.jpg": "有三面镜与凳子的化妆间。几个人一起准备，也各有各的位置。",
-        "stay2-19.jpg": "拖鞋收纳架。每层都备拖鞋，光脚的时间也自在。",
-        "stay2-20.jpg": "STAY 2 门牌。在楼梯平台再确认一次，然后开门。"
-      }
-    },
-    "ja": {
-      "intro": "2階は6名で使うフロアです。竹の韓紙窓から光がふるいにかけられ、座卓を囲んでお茶を分けるのに向いています。靴を脱いで座る場所がフロアの真ん中にある、3フロアのなかでいちばんゆっくりした階です。",
-      "photos": {
-        "stay2-main.jpg": "竹の韓紙窓から光がふるいにかけられます。座卓に朝食を並べれば、一日の始まりが少しゆっくりになります。",
-        "stay2-a.jpg": "窓辺のベッドに横になると、竹の文様が天井まで続きます。光が変わるのをそのまま眺めていられる場所。",
-        "stay2-b.jpg": "階段を上がると座卓とスリッパ。靴を脱いで座る場所をフロアの真ん中に置きました。",
-        "stay2-c.jpg": "竹の扉と低い壁灯。扉を閉めれば、ひとつの部屋が静かに独立します。",
-        "stay2-d.jpg": "浴室のシャワーブースと洗面台。水気の多い場所は明るいタイルで仕上げました。",
-        "stay2-06.jpg": "2段ベッドの横に、竹の窓が長く連なります。眠るときも光と風が一緒にそばにいます。",
-        "stay2-07.jpg": "ダイニングとベッドが同じ窓に面しています。6名が座っても、互いの場所が重ならない配置です。",
-        "stay2-08.jpg": "アーチ型のヘッドボードと壁灯。曲線がひとつあるだけで、部屋の印象がやわらぎます。",
-        "stay2-09.jpg": "下段ベッドから見上げる竹の窓。朝の光がこの場所にいちばん先に入ってきます。",
-        "stay2-10.jpg": "上段から見下ろした部屋。フロアの形が一目でわかり、初めての仲間もすぐに慣れます。",
-        "stay2-11.jpg": "曲がった壁に沿って竹の窓が続きます。壁の曲線を隠さず、そのまま生かしました。",
-        "stay2-12.jpg": "2段ベッドと階段。上り下りの幅を広くとってあるので、荷物を持っていても楽です。",
-        "stay2-13.jpg": "カプセルコーヒーとKANUの浄水器。水はいつでもすぐに、コーヒーは一杯ずつ。",
-        "stay2-14.jpg": "ドラム洗濯機。フロアごとに一台あるので、他人の時間を待たなくてすみます。",
-        "stay2-15.jpg": "タオルのバスケット。今日使う分と取り替え用を分けて入れてあります。",
-        "stay2-16.jpg": "浴室のトイレと洗面台。狭い空間ほど、物の置き場所を決めてあります。",
-        "stay2-17.jpg": "洗面台と鏡、シャワーブースが一列に続きます。朝の順番が自然に決まる動線です。",
-        "stay2-18.jpg": "三面鏡とスツールのあるパウダールーム。何人かで一緒に支度しても、それぞれの場所があります。",
-        "stay2-19.jpg": "スリッパの収納棚。フロアごとにスリッパを置いて、はだしの時間を気楽にしました。",
-        "stay2-20.jpg": "STAY 2のドアサイン。踊り場でもう一度確かめてから扉を開けます。"
-      }
-    }
+    ko: "최대 6명이 함께 머무는 2층 공간입니다. 대나무 한지 창으로 은은하게 빛이 들어오고, 퀸 침대 3개와 좌식 티 테이블이 어우러져 일행과 차 한 잔 나누며 여유롭게 쉬어 가기 좋습니다.",
+    en: "The second-floor space is shared by up to 6 guests. Light comes softly through the bamboo hanji windows, and three queen beds with a low tea table come together, so you can sit with your group over a cup of tea.",
+    zh: "二楼空间最多可住6人。竹格韩纸窗透进柔和的光，三张Queen床与矮茶桌相互衬托，适合与同伴一起喝杯茶、坐下来歇一歇。",
+    ja: "2階は最大6名でお使いいただける空間です。竹の韓紙窓から光がやわらかく差し込み、クイーンサイズのベッド3台と座卓が調和し、仲間とお茶を一杯楽しみながらくつろげます。"
   },
   "stay3": {
-    "ko": {
-      "intro": "3층은 넷이 쓰는 층입니다. 한지 간살 파티션으로 잠자는 자리와 머무는 자리를 나누고, 창가 티 테이블에서 골목의 지붕을 바라봅니다. 세 층 가운데 가장 조용해, 하루를 정리하기 좋은 층.",
-      "photos": {
-        "stay3-main.jpg": "목조 천장 아래 침대 두 개와 작은 주방. 가장 높은 층에서 가장 조용한 밤을 보냅니다.",
-        "stay3-a.jpg": "침대 두 개와 원형 벽조명. 넷이 머물러도 방이 넓게 느껴지도록 가구를 낮게 두었습니다.",
-        "stay3-b.jpg": "창가 티 테이블의 주전자와 찻잔. 골목의 지붕을 바라보며 차 한 잔 나누는 자리.",
-        "stay3-c.jpg": "다이닝과 TV, 주방이 한쪽에 모여 있습니다. 오래 머무는 하루의 중심이 되는 자리입니다.",
-        "stay3-d.jpg": "티 세트 클로즈업. 한 잔의 차를 위해 준비한 작은 그릇들입니다.",
-        "stay3-06.jpg": "침대에서 창까지 이어지는 원목 벽. 나무 결이 방의 온도를 그대로 지켜 줍니다.",
-        "stay3-07.jpg": "한지 간살 파티션이 잠자는 쪽과 머무는 쪽을 나눕니다. 문을 열어 두면 하나의 큰 방이 됩니다.",
-        "stay3-08.jpg": "목조 헤드보드와 벽조명. 눕기 전 마지막 불빛은 늘 낮게 둡니다.",
-        "stay3-09.jpg": "원형 아치 조명. 파티션 위로 은은하게 번지는 빛이 이 층의 밤을 만듭니다.",
-        "stay3-10.jpg": "조식 세팅과 침대, 그 사이의 파티션. 네 사람의 아침이 서로를 방해하지 않는 거리입니다.",
-        "stay3-11.jpg": "창가 다이닝 테이블. 해가 기울면 이 자리가 가장 먼저 따뜻해집니다.",
-        "stay3-12.jpg": "다이닝과 화장대. 먹는 자리와 준비하는 자리를 나눠 두었습니다.",
-        "stay3-13.jpg": "삼면 거울 화장대. 넷이 함께 써도 아침 준비가 겹치지 않습니다.",
-        "stay3-14.jpg": "주방과 세탁기, 복도. 필요한 것은 이 층 안에서 모두 해결됩니다.",
-        "stay3-15.jpg": "욕실의 세면대와 거울. 물빛이 은은하게 반사되는 밝은 마감입니다.",
-        "stay3-16.jpg": "샤워부스와 어메니티. 샴푸·컨디셔너·바디워시는 모든 층에 같은 것으로 둡니다.",
-        "stay3-17.jpg": "변기와 세면대. 좁은 욕실에서도 손 닿는 곳은 비우고 정돈했습니다.",
-        "stay3-18.jpg": "수건 바구니. 넷이 쓰는 층이라 여유 있게 채워 둡니다.",
-        "stay3-19.jpg": "캡슐커피와 카누 정수기. 3층에도 한 잔의 여유를 두었습니다.",
-        "stay3-20.jpg": "복도 안내 사인. 계단을 오르며 층의 이름을 한 번 더 확인합니다."
-      }
-    },
-    "en": {
-      "intro": "The third floor is shared by four. Hanji lattice partitions divide the sleeping side from the living side, and the window-side tea table looks out over the alley roofs. The quietest of the three — a good floor for closing a day.",
-      "photos": {
-        "stay3-main.jpg": "Two beds and a small kitchen under a timber ceiling. The highest floor, the quietest night.",
-        "stay3-a.jpg": "Two beds and round wall lights. Furniture kept low so the room still feels wide with four.",
-        "stay3-b.jpg": "Teapot and cups on the window-side table. A place for one cup of tea, looking over the alley roofs.",
-        "stay3-c.jpg": "Dining, TV and kitchen gathered on one side. The centre of a long, slow day.",
-        "stay3-d.jpg": "A tea set close up. Small vessels set aside for a single cup.",
-        "stay3-06.jpg": "A wall of solid wood running from the beds to the window. Its grain keeps the room's warmth as it is.",
-        "stay3-07.jpg": "Hanji lattice partitions divide sleeping from staying. Leave them open and it becomes one large room.",
-        "stay3-08.jpg": "A wooden headboard and wall light. The last light before lying down is always kept low.",
-        "stay3-09.jpg": "A round arched light. Its glow spreads softly over the partition and makes this floor's night.",
-        "stay3-10.jpg": "Breakfast, beds, and the partition between them. A distance that lets four mornings pass without disturbing each other.",
-        "stay3-11.jpg": "The dining table by the window. As the sun lowers, this seat warms first.",
-        "stay3-12.jpg": "Dining and vanity. One place to eat, another to get ready.",
-        "stay3-13.jpg": "A three-way mirror vanity. Four can get ready in the morning without colliding.",
-        "stay3-14.jpg": "Kitchen, washer and corridor. Everything you need is settled on this floor.",
-        "stay3-15.jpg": "Sink and mirror in the bathroom. A pale finish that catches the water's light.",
-        "stay3-16.jpg": "Shower booth and amenities. Shampoo, conditioner and body wash are the same on every floor.",
-        "stay3-17.jpg": "Toilet and sink. Even in a small bathroom, what your hands reach is cleared and ordered.",
-        "stay3-18.jpg": "Towel baskets. A floor for four, so they are filled with room to spare.",
-        "stay3-19.jpg": "Capsule coffee and a KANU purifier. Room for one slow cup on the third floor too.",
-        "stay3-20.jpg": "Corridor signage. Up the stairs, the floor's name is confirmed once more."
-      }
-    },
-    "zh": {
-      "intro": "三楼是四人共用的一层。韩纸格栅隔断把睡处与停留的地方分开，在窗边茶桌眺望小巷的屋顶。三层之中最安静，适合把一天收拢起来。",
-      "photos": {
-        "stay3-main.jpg": "木制天花板下两张床与一个小厨房。在最高的一层，度过最安静的夜。",
-        "stay3-a.jpg": "两张床与圆形壁灯。家具都放得低，四人住也不觉得窄。",
-        "stay3-b.jpg": "窗边茶桌上的茶壶与茶杯。望着小巷的屋顶，分一杯茶的位置。",
-        "stay3-c.jpg": "餐桌、电视与厨房都收在一侧。是长住日子里一天的中心。",
-        "stay3-d.jpg": "茶具特写。为了一杯茶而准备的小小器皿。",
-        "stay3-06.jpg": "从床一直延伸到窗的原木墙。木纹就这样守住了房间的温度。",
-        "stay3-07.jpg": "韩纸格栅隔断把睡处与停留处隔开。敞开就是一间大房。",
-        "stay3-08.jpg": "木质床头与壁灯。睡前最后的光，总是放得很低。",
-        "stay3-09.jpg": "圆形拱形灯。光淡淡地漫过隔断，成就这一层的夜。",
-        "stay3-10.jpg": "早餐、床，以及两者之间的隔断。四人份的早晨互不打扰的距离。",
-        "stay3-11.jpg": "窗边餐桌。太阳西斜时，这个位子最先暖起来。",
-        "stay3-12.jpg": "餐桌与化妆台。吃饭的地方和准备的地方分开了。",
-        "stay3-13.jpg": "三面镜化妆台。四人同住，早晨的准备也不会撞上。",
-        "stay3-14.jpg": "厨房、洗衣机与走廊。需要的一切都在这一层解决。",
-        "stay3-15.jpg": "浴室的洗手台与镜子。浅色饰面，水光柔和地反射。",
-        "stay3-16.jpg": "淋浴间与备品。洗发水、护发素、沐浴露每层都一样。",
-        "stay3-17.jpg": "马桶与洗手台。浴室虽小，伸手可及之处都空出来、收拾好了。",
-        "stay3-18.jpg": "毛巾篮。四人用的一层，装得宽裕。",
-        "stay3-19.jpg": "胶囊咖啡与 KANU 净水器。三楼也留了一杯的余裕。",
-        "stay3-20.jpg": "走廊指示牌。走上楼梯，再确认一次楼层的名字。"
-      }
-    },
-    "ja": {
-      "intro": "3階は4名で使うフロアです。韓紙格子のパーティションで眠る場所と過ごす場所を分け、窓辺のティーテーブルから路地の屋根を眺めます。3フロアのなかでいちばん静かで、一日を整えるのにいい階です。",
-      "photos": {
-        "stay3-main.jpg": "木の天井の下にベッド2台と小さなキッチン。いちばん高い階で、いちばん静かな夜を過ごします。",
-        "stay3-a.jpg": "ベッド2台と丸い壁灯。4名でも広く感じられるよう、家具は低く抑えました。",
-        "stay3-b.jpg": "窓辺のティーテーブルの急須と湯呑み。路地の屋根を眺めながら、お茶を一杯分け合う場所。",
-        "stay3-c.jpg": "ダイニングとテレビ、キッチンが片側にまとまっています。長く過ごす一日の中心になる場所です。",
-        "stay3-d.jpg": "ティーセットのクローズアップ。一杯のお茶のために用意した小さな器です。",
-        "stay3-06.jpg": "ベッドから窓まで続く無垢の木の壁。木目が部屋の温度をそのまま保ってくれます。",
-        "stay3-07.jpg": "韓紙格子のパーティションが眠る側と過ごす側を分けます。開けておけばひとつの大きな部屋になります。",
-        "stay3-08.jpg": "木のヘッドボードと壁灯。横になる前の最後の灯りは、いつも低く。",
-        "stay3-09.jpg": "丸いアーチの灯り。パーティションの上にほのかに広がる光が、この階の夜をつくります。",
-        "stay3-10.jpg": "朝食とベッド、そのあいだのパーティション。4人の朝が互いを邪魔しない距離です。",
-        "stay3-11.jpg": "窓辺のダイニングテーブル。日が傾くと、この席がいちばん先に暖まります。",
-        "stay3-12.jpg": "ダイニングと化粧台。食べる場所と支度する場所を分けてあります。",
-        "stay3-13.jpg": "三面鏡の化粧台。4名で使っても朝の支度が重なりません。",
-        "stay3-14.jpg": "キッチンと洗濯機、廊下。必要なことはこのフロアのなかで全部済みます。",
-        "stay3-15.jpg": "浴室の洗面台と鏡。水の光がほのかに映る明るい仕上げです。",
-        "stay3-16.jpg": "シャワーブースとアメニティ。シャンプー・コンディショナー・ボディソープは全フロア同じものです。",
-        "stay3-17.jpg": "トイレと洗面台。狭い浴室でも、手の届くところは空けて整えてあります。",
-        "stay3-18.jpg": "タオルのバスケット。4名で使う階なので、ゆとりをもって入れてあります。",
-        "stay3-19.jpg": "カプセルコーヒーとKANUの浄水器。3階にも一杯のゆとりを置きました。",
-        "stay3-20.jpg": "廊下のサイン。階段を上がりながら、フロアの名前をもう一度確かめます。"
-      }
-    }
+    ko: "최대 4명이 함께 머무는 가장 조용한 3층 공간입니다. 한지 간살 파티션으로 나뉜 퀸 침대 2개와 창가 티 테이블, 간이 주방이 갖춰져 있어 하루를 차분하게 마무리하기 좋습니다.",
+    en: "The third floor is the quietest space and is shared by up to 4 guests. Two queen beds divided by hanji lattice partitions, a tea table by the window and a kitchenette are all in place, so the day can be rounded off calmly.",
+    zh: "三楼是最安静的空间，最多可住4人。韩纸格栅隔断分开的两张Queen床、窗边茶桌和简易厨房一应俱全，适合安静地为一天收尾。",
+    ja: "3階はもっとも静かな空間で、最大4名でお使いいただけます。韓紙格子のパーティションで仕切られたクイーンサイズのベッド2台、窓辺のティーテーブル、簡易キッチンを備え、一日を落ち着いて締めくくれます。"
   }
-};;
+};
 
 var PANEL_META = {
   stay1: { t: "r1_t", s: "r1_s" },
@@ -1529,7 +1240,6 @@ var lbThumbs = document.getElementById("lb-thumbs");
 var lbBadge = document.getElementById("lb-badge");
 var lbTitle = document.getElementById("lb-title");
 var lbSpec = document.getElementById("lb-spec");
-var lbNow = document.getElementById("lb-now");
 var lbTags = document.getElementById("lb-tags");
 var lbIntro = document.getElementById("lb-intro");
 var lbCapT = document.getElementById("lb-cap-t");
@@ -1540,22 +1250,10 @@ var curKey = null;
 var curIdx = 0;
 
 function dic(){ return I18N[curLang()] || I18N.ko; }
-function storyPack(key){
-  var s = ROOM_STORY[key];
-  if (!s) return null;
-  return s[curLang()] || s.ko || null;
-}
-function storyOf(key, file){
-  var pack = storyPack(key);
-  var ko = ROOM_STORY[key] && ROOM_STORY[key].ko;
-  if (pack && pack.photos && pack.photos[file]) return pack.photos[file];
-  return (ko && ko.photos && ko.photos[file]) || "";
-}
 function introOf(key){
-  var pack = storyPack(key);
-  if (pack && pack.intro) return pack.intro;
-  var ko = ROOM_STORY[key] && ROOM_STORY[key].ko;
-  return (ko && ko.intro) || "";
+  var s = ROOM_STORY[key];
+  if (!s) return "";
+  return s[curLang()] || s.ko || "";
 }
 function buildThumbs(gal){
   if (!lbThumbs) return;
@@ -1582,11 +1280,9 @@ function markThumb(){
 function updatePanel(key){
   var d = dic();
   var m = PANEL_META[key];
-  var p = curGal.photos[curIdx];
   if (lbBadge) lbBadge.textContent = curGal.label || "";
   if (lbTitle) lbTitle.textContent = m ? (d[m.t] || "") : "";
   if (lbSpec) lbSpec.textContent = m ? (d[m.s] || "") : "";
-  if (lbNow) lbNow.textContent = storyOf(key, p[0]) || capOf(curGal, curIdx);
   if (lbTags){
     var keys = ROOM_TAGS[key] || [], html = "";
     for (var i = 0; i < keys.length; i++) html += '<span class="tag">' + (d[keys[i]] || "") + "</span>";
@@ -1598,9 +1294,11 @@ function updatePanel(key){
 function renderSlide(){
   if (!curGal) return;
   var p = curGal.photos[curIdx];
+  var isRoom = !!(curKey && PANEL_META[curKey]);
   lbImg.src = IMG_BASE + p[0];
   lbImg.alt = capOf(curGal, curIdx);
-  if (lbCapT) lbCapT.textContent = capOf(curGal, curIdx);
+  if (lbCap) lbCap.classList.toggle("room", isRoom);
+  if (lbCapT) lbCapT.textContent = isRoom ? (curGal.label || "") : capOf(curGal, curIdx);
   if (lbCapN) lbCapN.textContent = (curIdx + 1) + " / " + curGal.photos.length;
   var nx = curGal.photos[(curIdx + 1) % curGal.photos.length];
   var pv = curGal.photos[(curIdx - 1 + curGal.photos.length) % curGal.photos.length];
