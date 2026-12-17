@@ -121,6 +121,7 @@ ul{padding:0;list-style:none}
 .hero-sub{margin-top:20px;font-size:clamp(15px,1.9vw,19px);color:rgba(255,255,255,.9);max-width:34em;line-height:1.7}
 .hero-open{margin-top:8px;font-size:13px;letter-spacing:.06em;color:var(--brass-soft)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+@media(max-width:560px){.hero-cta .btn{flex:1 1 auto;padding:14px 16px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:2px;font-size:13.5px;font-weight:600;letter-spacing:.06em;transition:transform .2s,background .25s,color .25s,border-color .25s}
 .btn:hover{transform:translateY(-1px)}
 .btn-brass{background:var(--brass);color:#fff}
@@ -250,6 +251,11 @@ ul{padding:0;list-style:none}
 .sms-btn .sb-n{font-size:clamp(17px,2.4vw,21px);font-weight:700;letter-spacing:.04em}
 .res-rule{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(239,233,223,.15);font-size:12.5px;color:rgba(239,233,223,.72)}
 .res-rule b{color:var(--ivory);font-weight:600}
+.checkin-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding:15px 20px;border:1px solid rgba(201,162,119,.55);border-radius:2px;background:rgba(166,124,78,.12);color:var(--ivory);font-size:13px;font-weight:600;letter-spacing:.04em;transition:background .25s,border-color .25s,transform .2s}
+.checkin-cta:hover{background:rgba(166,124,78,.22);border-color:var(--brass-soft);transform:translateY(-1px)}
+.checkin-cta::after{color:var(--brass-soft);font-weight:400}
+.checkin-cta:hover::after{transform:translateX(3px)}
+@media(max-width:560px){.checkin-cta{padding:14px 16px;font-size:12.5px}}
 
 /* ---------- location ---------- */
 .loc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:start;margin-top:clamp(28px,4vw,48px)}
@@ -365,6 +371,7 @@ ul{padding:0;list-style:none}
       <div class="hero-cta">
         <a class="btn btn-brass arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="cta_book">예약하기</a>
         <a class="btn btn-ghost" href="guide.html" data-i18n="cta_guide">게스트 가이드 보기</a>
+        <a class="btn btn-ghost" href="https://checkin.fillstory.com/ZQW0GGM5" target="_blank" rel="noopener" data-i18n="cta_checkin">셀프 체크인</a>
       </div>
     </div>
     <span class="scroll-hint">SCROLL</span>
@@ -581,6 +588,7 @@ ul{padding:0;list-style:none}
         </div>
         <div class="reveal">
           <div class="note" style="border-left-color:var(--brass-soft);color:rgba(239,233,223,.78)" data-i18n="res_co"><strong style="color:var(--ivory)">체크인 15:00 · 체크아웃 11:00</strong>현관 QR로 체크인하시면 자동으로 연동되어 휴대폰으로 입구문·객실 문을 열 수 있고, 객실 비밀번호도 함께 공유됩니다.</div>
+          <a class="checkin-cta arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5" target="_blank" rel="noopener" data-i18n="res_checkin">셀프 체크인 바로가기</a>
           <div class="res-rule">
             <span><b data-i18n="rr1_k">금연</b> <span data-i18n="rr1_v">건물 전체</span></span>
             <span><b data-i18n="rr2_k">매너타임</b> <span data-i18n="rr2_v">00:00 ~ 07:00</span></span>
@@ -695,7 +703,7 @@ var I18N = {
     nav_about: "소개", nav_rooms: "객실", nav_reserve: "예약", nav_location: "오시는 길", nav_guide: "게스트 가이드", nav_book: "예약하기",
     hero_sub: "서울 중구 오장동, 도심 속 고요한 한옥 호스텔",
     hero_open: "2026년 12월 중순 오픈",
-    cta_guide: "게스트 가이드 보기", cta_loc: "오시는 길 &amp; 문의", cta_book: "예약하기",
+    cta_guide: "게스트 가이드 보기", cta_loc: "오시는 길 &amp; 문의", cta_book: "예약하기", cta_checkin: "셀프 체크인",
     fact_l1: "객실", fact_v1: "1F · 2F · 3F · 3실",
     fact_l2: "정원", fact_v2: "최대 18인",
     fact_l3: "체크인", fact_v3: "15:00 · 셀프 체크인",
@@ -731,6 +739,7 @@ var I18N = {
     res_sms_l: "문자로 문의하기 · 전화 상담 없음",
     res_note: "전화 통화는 운영하지 않습니다. 문자·메신저로만 안내드리며, 영어 메시지도 환영합니다.",
     res_co: "<strong style=\"color:#EFE9DF\">체크인 15:00 · 체크아웃 11:00</strong>현관 QR로 체크인하시면 자동으로 연동되어 휴대폰으로 입구문·객실 문을 열 수 있고, 객실 비밀번호도 함께 공유됩니다.",
+    res_checkin: "셀프 체크인 바로가기",
     rr1_k: "금연", rr1_v: "건물 전체", rr2_k: "매너타임", rr2_v: "00:00 ~ 07:00", rr3_k: "주차", rr3_v: "전용 주차장 없음",
     loc_h: "오시는 길",
     copy_addr: "주소 복사", copied: "복사되었습니다",
@@ -752,7 +761,7 @@ var I18N = {
     nav_about: "About", nav_rooms: "Rooms", nav_reserve: "Reservation", nav_location: "Location", nav_guide: "Guest Guide",
     hero_sub: "A quiet hanok hostel in the heart of Seoul",
     hero_open: "Opening mid-December 2026",
-    cta_guide: "Guest Guide", cta_loc: "Getting Here &amp; Contact",
+    cta_guide: "Guest Guide", cta_loc: "Getting Here &amp; Contact", cta_checkin: "Self Check-in",
     fact_l1: "Stay", fact_v1: "3 floors · 3 rooms",
     fact_l2: "Capacity", fact_v2: "Up to 18 guests",
     fact_l3: "Check-in", fact_v3: "15:00 · Self check-in",
@@ -787,6 +796,7 @@ var I18N = {
     res_sms_l: "Text us · no phone calls",
     res_note: "We answer by text or messenger only — no phone calls, please. English messages are welcome.",
     res_co: "<strong style=\"color:#EFE9DF\">Check-in 15:00 · Check-out 11:00</strong>Scan the entrance QR to check in — it automatically links your phone to unlock both the front and room doors, and shares your room passcode.",
+    res_checkin: "Go to Self Check-in",
     rr1_k: "Smoke-free", rr1_v: "whole building", rr2_k: "Quiet hours", rr2_v: "00:00 – 07:00", rr3_k: "Parking", rr3_v: "none on site",
     loc_h: "Getting here",
     copy_addr: "Copy address", copied: "Copied",
@@ -807,7 +817,7 @@ var I18N = {
     nav_about: "关于", nav_rooms: "客房", nav_reserve: "预订", nav_location: "交通", nav_guide: "住客指南",
     hero_sub: "首尔市中心，一座安静的韩屋旅舍",
     hero_open: "2026年12月中旬开业",
-    cta_guide: "住客指南", cta_loc: "交通与联系",
+    cta_guide: "住客指南", cta_loc: "交通与联系", cta_checkin: "自助入住",
     fact_l1: "客房", fact_v1: "3层 · 3间",
     fact_l2: "人数", fact_v2: "最多18人",
     fact_l3: "入住", fact_v3: "15:00 · 自助入住",
@@ -842,6 +852,7 @@ var I18N = {
     res_sms_l: "发送短信 · 不接受电话",
     res_note: "我们不接听电话，仅通过短信或通讯软件回复，欢迎英文留言。",
     res_co: "<strong style=\"color:#EFE9DF\">入住 15:00 · 退房 11:00</strong>在玄关扫描二维码自助入住后系统将自动联动，您可直接用手机打开入口与客房门，客房密码也会同步自动分享。",
+    res_checkin: "前往自助入住",
     rr1_k: "禁烟", rr1_v: "整栋", rr2_k: "安静时段", rr2_v: "00:00 – 07:00", rr3_k: "停车", rr3_v: "无专用停车场",
     loc_h: "交通指南",
     copy_addr: "复制地址", copied: "已复制",
@@ -862,7 +873,7 @@ var I18N = {
     nav_about: "について", nav_rooms: "客室", nav_reserve: "予約", nav_location: "アクセス", nav_guide: "ゲストガイド",
     hero_sub: "ソウル中心部、静かな韓屋ホステル",
     hero_open: "2026年12月中旬オープン",
-    cta_guide: "ゲストガイド", cta_loc: "アクセス・お問合せ",
+    cta_guide: "ゲストガイド", cta_loc: "アクセス・お問合せ", cta_checkin: "セルフチェックイン",
     fact_l1: "客室", fact_v1: "3フロア・3室",
     fact_l2: "定員", fact_v2: "最大18名",
     fact_l3: "チェックイン", fact_v3: "15:00・セルフ",
@@ -897,6 +908,7 @@ var I18N = {
     res_sms_l: "SMSで問い合わせる・電話不可",
     res_note: "お電話での対応はしておりません。SMS・メッセンジャーのみで承ります。",
     res_co: "<strong style=\"color:#EFE9DF\">チェックイン 15:00 · チェックアウト 11:00</strong>玄関のQRコードでセルフチェックインすると自動連携され、スマホで入口・客室ドアを開錠できるほか、客室の暗証番号も自動で共有されます。",
+    res_checkin: "セルフチェックインへ",
     rr1_k: "禁煙", rr1_v: "建物全体", rr2_k: "マナー時間", rr2_v: "00:00 – 07:00", rr3_k: "駐車場", rr3_v: "専用なし",
     loc_h: "アクセス",
     copy_addr: "住所をコピー", copied: "コピーしました",

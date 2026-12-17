@@ -220,16 +220,19 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 .note-box.warn { background: var(--warn-bg); border-left-color: var(--warn); color: var(--warn); }
 .note-box strong { display: block; margin-bottom: 2px; }
 
-/* Appliance Switcher */
-.app-pills { display: flex; gap: 6px; margin-bottom: 12px; overflow-x: auto; }
-.app-pill {
-  flex: 0 0 auto; padding: 7px 13px; border-radius: 999px;
-  background: var(--paper); border: 1px solid var(--line);
-  font-size: 13px; font-weight: 700; color: var(--soft);
+/* Appliance Sections (stacked, no sub-tabs) */
+.app-item { padding-top: 18px; margin-top: 18px; border-top: 1px solid var(--line); }
+.app-item:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+.app-title {
+  display: flex; align-items: center; gap: 9px; margin: 0 0 2px;
+  font-family: "Hahmlet", Georgia, serif;
+  font-size: 16px; font-weight: 700; color: var(--ink);
 }
-.app-pill.active { background: var(--brass); color: #FFF; border-color: var(--brass); }
-.app-view { display: none; }
-.app-view.active { display: block; }
+.app-num {
+  flex: 0 0 auto; width: 23px; height: 23px; border-radius: 999px;
+  background: var(--brass); color: #FFF; font-size: 12px; font-weight: 700; line-height: 1;
+  display: grid; place-items: center;
+}
 
 .photo-box {
   border-radius: 12px; overflow: hidden; border: 1px solid var(--line);
@@ -461,12 +464,8 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
         <h2 class="block-title" data-i18n="app_h">가전 · 설비 사용법</h2>
         <span class="block-kicker">APPLIANCES</span>
       </div>
-      <div class="app-pills">
-        <button class="app-pill active" data-app="purifier" data-i18n="tab_pur">정수기</button>
-        <button class="app-pill" data-app="washer" data-i18n="tab_was">세탁기·세제</button>
-        <button class="app-pill" data-app="coffee" data-i18n="tab_cof">커피머신</button>
-      </div>
-      <div class="app-view active" id="view-purifier">
+      <section class="app-item" id="app-purifier">
+        <h3 class="app-title"><span class="app-num" aria-hidden="true">1</span><span data-i18n="tab_pur">정수기</span></h3>
         <div class="photo-box" id="zoom-purifier" data-zoom="purifier_ko.jpg">
           <img id="img-purifier" src="purifier_ko.jpg" alt="Purifier">
         </div>
@@ -474,8 +473,9 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
           <strong data-i18n="pur_t">쿠쿠 무전원 정수기 (정수 전용)</strong>
           <span data-i18n="pur_d">상단 다이얼을 시계 방향으로 돌리면 물이 나오고 반대로 돌리면 잠깁니다. 냉수 기능 없이 정수만 제공됩니다.</span>
         </div>
-      </div>
-      <div class="app-view" id="view-washer">
+      </section>
+      <section class="app-item" id="app-washer">
+        <h3 class="app-title"><span class="app-num" aria-hidden="true">2</span><span data-i18n="tab_was">세탁기·세제</span></h3>
         <div class="photo-box" id="zoom-washer" data-zoom="washer_ko.jpg">
           <img id="img-washer" src="washer_ko.jpg" alt="Washer">
         </div>
@@ -483,12 +483,17 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
           <strong data-i18n="det_t">캡슐 세제 사용 순서</strong>
           <span data-i18n="det_d">① 세탁조에 캡슐을 먼저 넣고 → ② 빨래를 넣어주세요. 섬유유연제가 포함돼 있어 타 유연제는 넣지 마세요.</span>
         </div>
-      </div>
-      <div class="app-view" id="view-coffee">
+      </section>
+      <section class="app-item" id="app-coffee">
+        <h3 class="app-title"><span class="app-num" aria-hidden="true">3</span><span data-i18n="tab_cof">커피머신</span></h3>
         <div class="photo-box" id="zoom-coffee" data-zoom="coffee_ko.jpg">
           <img id="img-coffee" src="coffee_ko.jpg" alt="Coffee Machine">
         </div>
-      </div>
+        <div class="note-box">
+          <strong data-i18n="cof_t">카누 바리스타 캡슐 커피머신</strong>
+          <span data-i18n="cof_d">① 물 채우기 → ② 예열(약 30초) → ③ 캡슐 넣기 → ④ 원하는 메뉴 버튼 누르기 → ⑤ 캡슐 빼기. 자세한 사용법은 위 설명서 이미지를 확인해 주세요.</span>
+        </div>
+      </section>
     </div>
 
     <div class="block">
@@ -630,6 +635,7 @@ const I18N = {
     app_h: "가전 · 설비 사용법", tab_pur: "정수기", tab_was: "세탁기·세제", tab_cof: "커피머신",
     pur_t: "쿠쿠 무전원 정수기 (정수 전용)", pur_d: "상단 다이얼을 시계 방향으로 돌리면 물이 나오고 반대로 돌리면 잠깁니다. 냉수 기능 없이 정수만 제공됩니다.",
     det_t: "캡슐 세제 사용 순서", det_d: "① 세탁조에 캡슐을 먼저 넣고 → ② 빨래를 넣어주세요. 섬유유연제가 포함돼 있어 타 유연제는 넣지 마세요.",
+    cof_t: "카누 바리스타 캡슐 커피머신", cof_d: "① 물 채우기 → ② 예열(약 30초) → ③ 캡슐 넣기 → ④ 원하는 메뉴 버튼 누르기 → ⑤ 캡슐 빼기. 자세한 사용법은 위 설명서 이미지를 확인해 주세요.",
     am_h: "객실 어메니티 · Wi-Fi",
     wifi_t: "객실 Wi-Fi · QR로 자동 연결",
     wifi_d: "각 방(1·2·3층)에 있는 Wi-Fi QR 안내판을 휴대폰 카메라로 찍으시면 비밀번호 입력 없이 자동으로 연결됩니다.",
@@ -665,9 +671,10 @@ const I18N = {
     r2_t: "Quiet Hours 00:00 ~ 07:00", r2_d: "Please keep noise down at night. No parties, outside visitors, or pets (service animals welcome).",
     r3_t: "Check-Out 11:00 Checklist", r3_d: "① Wash dishes ② Empty fridge ③ Gather trash in room bin ④ Close windows & turn off A/C ⑤ Check belongings",
     bag_t: "Free Luggage Storage", bag_d: "Free luggage storage is available in the 1F common area before check-in & after check-out.",
-    app_h: "Appliance Guides (Tap to zoom)", tab_pur: "Purifier", tab_was: "Washer·Pods", tab_cof: "Coffee",
+    app_h: "Appliance Guides (Tap to zoom)", tab_pur: "Purifier", tab_was: "Washer · Detergent", tab_cof: "Coffee Machine",
     pur_t: "CUCKOO Non-Electric Purifier (Room-temp)", pur_d: "Turn top dial clockwise for water, counter-clockwise to close. Room-temp purified water only (no cold water).",
     det_t: "Detergent Pod Order", det_d: "① Place 1 pod in the drum first → ② Add laundry. Fabric softener is included; do not add extra.",
+    cof_t: "KANU Barista Capsule Coffee Machine", cof_d: "① Fill water → ② Preheat (about 30 sec) → ③ Insert a capsule → ④ Press the menu button you want → ⑤ Eject the capsule. See the guide image above for details.",
     am_h: "Amenities · Wi-Fi",
     wifi_t: "In-room Wi-Fi · Connect by QR",
     wifi_d: "Scan the Wi-Fi QR board in your room (1F / 2F / 3F) with your phone camera and it connects automatically — no password needed.",
@@ -703,9 +710,10 @@ const I18N = {
     r2_t: "安静时段 00:00 ~ 07:00", r2_d: "深夜请保持安静。禁止派对、外部访客及宠物入内（导盲犬除外）。",
     r3_t: "退房 11:00 清单", r3_d: "① 清洗餐具 ② 清空冰箱 ③ 垃圾放入室内垃圾桶 ④ 关窗及空调 ⑤ 检查随身物品",
     bag_t: "免费行李寄存", bag_d: "入住前及退房后可在1楼公共区域免费寄存行李。",
-    app_h: "家电使用说明（点击放大）", tab_pur: "净水器", tab_was: "洗衣机·凝珠", tab_cof: "咖啡机",
+    app_h: "家电使用说明（点击放大）", tab_pur: "净水器", tab_was: "洗衣机·洗衣凝珠", tab_cof: "咖啡机",
     pur_t: "福库无电源净水器（仅常温水）", pur_d: "顺时针旋转顶部旋钮出水，逆时针关闭。仅提供常温净水，无冷水功能。",
     det_t: "洗衣凝珠顺序", det_d: "① 先将1颗凝珠放入滚筒 → ② 再放入衣物。已含柔顺剂，请勿另加。",
+    cof_t: "KANU Barista 胶囊咖啡机", cof_d: "① 加水 → ② 预热（约30秒）→ ③ 放入胶囊 → ④ 按下所需菜单按钮 → ⑤ 取出胶囊。详细用法请查看上方说明图。",
     am_h: "客房设施 · Wi-Fi",
     wifi_t: "客房 Wi-Fi · 扫码自动连接",
     wifi_d: "用手机相机扫描各客房（1·2·3层）内的 Wi-Fi 二维码牌，无需输入密码即可自动连接。",
@@ -741,9 +749,10 @@ const I18N = {
     r2_t: "マナータイム 00:00 ~ 07:00", r2_d: "深夜はお静かにお過ごしください。パーティー・外部訪問客・ペット不可（補助犬除く）。",
     r3_t: "チェックアウト 11:00", r3_d: "① 食器洗浄 ② 冷蔵庫を空に ③ ゴミは室内のゴミ箱へ ④ 窓・空調OFF ⑤ お忘れ物確認",
     bag_t: "無料荷物お預かり", bag_d: "チェックイン前・チェックアウト後は1階共用スペースに無料で荷物を置けます。",
-    app_h: "家電の使い方（タップで拡大）", tab_pur: "浄水器", tab_was: "洗濯機·洗剤", tab_cof: "コーヒー",
+    app_h: "家電の使い方（タップで拡大）", tab_pur: "浄水器", tab_was: "洗濯機·洗剤", tab_cof: "コーヒーマシン",
     pur_t: "CUCKOO 無電源浄水器（常温のみ）", pur_d: "上部ダイヤルを時計回りで水が出て反対で止まります。冷水機能はなく常温の浄水のみです。",
     det_t: "ジェルボールの順番", det_d: "① 先に洗濯槽へジェルボール → ② 洗濯物を投入。柔軟剤入りのため追加不要です。",
+    cof_t: "KANU バリスタ カプセルコーヒーマシン", cof_d: "① 給水 → ② 予熱（約30秒）→ ③ カプセル投入 → ④ メニューボタンを押す → ⑤ カプセル排出。詳しい使い方は上の説明書画像をご覧ください。",
     am_h: "客室設備 · Wi-Fi",
     wifi_t: "客室 Wi-Fi ・ QRで自動接続",
     wifi_d: "各客室（1・2・3階）の Wi-Fi QR プレートをスマホのカメラで読み取ると、パスワード入力なしで自動で接続されます。",
@@ -795,14 +804,6 @@ document.querySelectorAll(".main-tab").forEach(tab => {
     document.querySelectorAll(".main-tab").forEach(t => t.classList.toggle("active", t === tab));
     document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + target));
     window.scrollTo({ top: document.querySelector(".tabs-bar").offsetTop - 2, behavior: "smooth" });
-  });
-});
-
-document.querySelectorAll(".app-pill").forEach(pill => {
-  pill.addEventListener("click", () => {
-    const target = pill.dataset.app;
-    document.querySelectorAll(".app-pill").forEach(p => p.classList.toggle("active", p === pill));
-    document.querySelectorAll(".app-view").forEach(v => v.classList.toggle("active", v.id === "view-" + target));
   });
 });
 
