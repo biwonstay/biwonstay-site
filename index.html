@@ -98,10 +98,16 @@ ul{padding:0;list-style:none}
 .nav-links a:hover{color:#fff}
 .nav-links a.guide{color:var(--brass-soft)}
 .lang-pill{display:inline-flex;gap:1px;padding:3px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
-.lang-btn{padding:5px 7px;border-radius:6px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:rgba(239,233,223,.75);line-height:1.2}
+.lang-btn{padding:5px 7px;border-radius:6px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:rgba(239,233,223,.75);line-height:1.2;white-space:nowrap}
 .lang-btn[aria-pressed="true"]{background:var(--brass);color:#fff}
-@media(max-width:1000px){.nav-links{display:none}}
+.hdr-book{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:2px;background:var(--brass);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.24);transition:background .25s,transform .2s,box-shadow .25s}
+.hdr-book:hover{background:#B78A59;transform:translateY(-1px);box-shadow:0 9px 22px rgba(0,0,0,.3)}
+.arrow-after::after{content:"→";display:inline-block;transition:transform .25s ease}
+.hdr-book:hover::after,.btn-book:hover::after,.lb-book:hover::after,.res-live:hover .rl-go::after{transform:translateX(3px)}
+@media(max-width:1000px){.nav-links{display:none}.hdr-right{gap:14px}}
+@media(max-width:560px){.hdr-in{gap:9px}.hdr-right{gap:8px}.hdr-book{padding:8px 10px;font-size:11px;letter-spacing:0}.brand{gap:8px}.brand .seal{width:34px;height:34px}.brand-ko{font-size:12.5px;letter-spacing:.06em}.brand-en{font-size:8px;letter-spacing:.14em}.lang-btn{padding:4px 4px;font-size:9.5px;letter-spacing:0}}
 @media(max-width:420px){.lang-btn{padding:5px 5px;font-size:10px}.brand-ko{font-size:13.5px;letter-spacing:.1em}}
+@media(max-width:400px){.hdr-in{gap:6px}.hdr-right{gap:6px}.brand{gap:6px}.brand .seal{width:30px;height:30px}.brand .seal-a{font-size:10.5px}.brand .seal-b{font-size:7.5px;letter-spacing:.1em}.brand-ko{font-size:11px;letter-spacing:0}.brand-en{font-size:7.5px;letter-spacing:.1em}.lang-btn{padding:4px 3px;font-size:9px;letter-spacing:0}.hdr-book{padding:7px 8px;font-size:10.5px}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:min(94vh,880px);display:flex;align-items:flex-end;padding-top:110px;background:var(--pine-deep);overflow:hidden}
@@ -199,6 +205,17 @@ ul{padding:0;list-style:none}
 .note{font-size:13px;line-height:1.9;color:var(--soft);border-left:2px solid var(--brass);padding-left:16px}
 .note strong{display:block;font-size:13.5px;color:var(--ink);margin-bottom:3px}
 
+/* ---------- booking actions ---------- */
+.room{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease,background-color .45s ease,border-color .45s ease}
+@media(hover:hover){
+  .room:hover{transform:translateY(-3px);background:rgba(255,255,255,.6);box-shadow:0 18px 46px rgba(31,28,24,.12),0 0 0 1px rgba(166,124,78,.3);border-top-color:transparent}
+}
+.room-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
+.btn-book{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:2px;background:var(--brass);color:#fff;font-size:13px;font-weight:700;letter-spacing:.08em;box-shadow:0 6px 18px rgba(166,124,78,.24);transition:background .25s,transform .2s,box-shadow .25s}
+.btn-book:hover{background:#B78A59;transform:translateY(-1px);box-shadow:0 10px 26px rgba(166,124,78,.32)}
+.room-actions .room-link{margin-top:0}
+@media(max-width:480px){.room-actions{gap:10px 14px}.btn-book{padding:11px 17px;font-size:12.5px;letter-spacing:.06em}.room-actions .room-link{font-size:11.5px}}
+
 /* ---------- night band ---------- */
 .band{position:relative;height:clamp(250px,40vh,400px);overflow:hidden;background:var(--pine-deep)}
 .band img{width:100%;height:100%;object-fit:cover;object-position:center 46%}
@@ -216,6 +233,17 @@ ul{padding:0;list-style:none}
 .res-card .rc-sub{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(239,233,223,.55);margin-top:3px}
 .res-card .rc-tag{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-soft);border:1px solid rgba(166,124,78,.5);padding:5px 9px;border-radius:999px;white-space:nowrap}
 .res-card[aria-disabled="true"]{cursor:default;opacity:.86}
+.res-live{display:block;padding:22px 20px;border:1px solid rgba(166,124,78,.6);border-radius:2px;background:linear-gradient(155deg,rgba(166,124,78,.26),rgba(255,255,255,.04) 65%);transition:background .3s,border-color .3s,transform .2s}
+.res-live:hover{background:linear-gradient(155deg,rgba(166,124,78,.36),rgba(255,255,255,.06) 65%);border-color:var(--brass-soft);transform:translateY(-1px)}
+.res-live .rl-k{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-soft)}
+.res-live .rl-t{display:block;font-family:var(--serif);font-size:clamp(17px,2.3vw,20px);font-weight:600;line-height:1.4;margin-top:9px;color:#F6F2EA}
+.res-live .rl-s{display:block;font-size:12.5px;line-height:1.7;color:rgba(239,233,223,.75);margin-top:7px}
+.res-live .rl-go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 18px;border-radius:2px;background:var(--brass);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.06em}
+.res-partners{display:grid;gap:8px;margin-top:10px}
+.res-card.mini{padding:12px 15px;opacity:.72}
+.res-card.mini .rc-name{font-size:13px}
+.res-card.mini .rc-sub{font-size:10px}
+.res-card.mini .rc-tag{font-size:9.5px;padding:4px 8px;border-color:rgba(239,233,223,.28);color:rgba(239,233,223,.7)}
 .sms-btn{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:16px;padding:20px;background:var(--brass);color:#fff;border-radius:2px;transition:background .25s}
 .sms-btn:hover{background:#B78A59}
 .sms-btn .sb-l{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;opacity:.9}
@@ -279,6 +307,9 @@ ul{padding:0;list-style:none}
 .lb-prev{left:clamp(8px,2vw,26px)}
 .lb-next{right:clamp(8px,2vw,26px)}
 .lb-cap{position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom));text-align:center;color:rgba(255,255,255,.8);font-size:12px;letter-spacing:.1em}
+.lb-book{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(58px + env(safe-area-inset-bottom));z-index:2;display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:2px;background:var(--brass);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.5);transition:background .25s}
+.lb-book:hover{background:#B78A59}
+.lb-book[hidden]{display:none}
 @media(max-width:600px){.lb img{max-height:74vh}}
 
 /* ---------- reveal ---------- */
@@ -315,6 +346,7 @@ ul{padding:0;list-style:none}
         <button class="lang-btn" type="button" data-lang="zh" aria-pressed="false">中文</button>
         <button class="lang-btn" type="button" data-lang="ja" aria-pressed="false">日本語</button>
       </div>
+      <a class="hdr-book arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="nav_book">예약하기</a>
     </div>
   </div>
 </header>
@@ -322,7 +354,7 @@ ul{padding:0;list-style:none}
 <main id="top">
   <!-- HERO -->
   <section class="hero">
-    <img class="hero-img" src="hero.jpg" alt="비원스테이 계단실의 둥근 원형 펜던트 조명" fetchpriority="high">
+    <img class="hero-img" src="hero.jpg" alt="비원스테이 1층 객실 전경 — 원형 한지 천장 조명과 벙크 베드, 다이닝 테이블" fetchpriority="high">
     <div class="hero-veil"></div>
     <div class="hero-in">
       <span class="seal"><span class="seal-a">秘苑</span><span class="seal-b">비원</span></span>
@@ -331,8 +363,8 @@ ul{padding:0;list-style:none}
       <p class="hero-sub" data-i18n="hero_sub">서울 중구 오장동, 도심 속 고요한 한옥 호스텔</p>
       <p class="hero-open" data-i18n="hero_open">2026년 12월 중순 오픈</p>
       <div class="hero-cta">
-        <a class="btn btn-brass" href="guide.html" data-i18n="cta_guide">게스트 가이드 보기</a>
-        <a class="btn btn-ghost" href="#location" data-i18n="cta_loc">오시는 길 &amp; 문의</a>
+        <a class="btn btn-brass arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="cta_book">예약하기</a>
+        <a class="btn btn-ghost" href="guide.html" data-i18n="cta_guide">게스트 가이드 보기</a>
       </div>
     </div>
     <span class="scroll-hint">SCROLL</span>
@@ -428,7 +460,10 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r1_c4">세탁·건조기</span>
             <span class="tag" data-i18n="r1_c5">간이 주방</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          <div class="room-actions">
+            <a class="btn-book arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="rooms_book">예약하기</a>
+            <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          </div>
         </div>
       </article>
 
@@ -455,7 +490,10 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r2_c3">좌식 티 테이블</span>
             <span class="tag" data-i18n="r2_c4">공용 라운지</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          <div class="room-actions">
+            <a class="btn-book arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="rooms_book">예약하기</a>
+            <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          </div>
         </div>
       </article>
 
@@ -482,7 +520,10 @@ ul{padding:0;list-style:none}
             <span class="tag" data-i18n="r3_c3">창가 티 테이블</span>
             <span class="tag" data-i18n="r3_c4">가장 조용한 층</span>
           </div>
-          <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          <div class="room-actions">
+            <a class="btn-book arrow-after" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="rooms_book">예약하기</a>
+            <button class="room-link" type="button" data-open-all data-i18n="rooms_open20">사진 20장 전체 보기</button>
+          </div>
         </div>
       </article>
 
@@ -509,19 +550,27 @@ ul{padding:0;list-style:none}
       <div class="reveal">
         <p class="kicker">RESERVATION</p>
         <h2 class="h2" data-i18n="res_h">예약 안내</h2>
-        <p class="lede" style="color:rgba(239,233,223,.8);margin-top:20px" data-i18n="res_p1">에어비앤비와 부킹닷컴 리스팅을 준비하고 있습니다. 오픈과 함께 이곳에서 바로 예약하실 수 있습니다.</p>
-        <p class="lede" style="color:rgba(239,233,223,.8)" data-i18n="res_p2">그 전에 궁금한 점이나 단체·장기 문의는 문자로 남겨 주세요. 확인하는 대로 답장드립니다.</p>
+        <p class="lede" style="color:rgba(239,233,223,.8);margin-top:20px" data-i18n="res_p1">아래 예약하기 버튼을 누르시면 비원스테이 실시간 예약 화면으로 바로 이동합니다. 날짜와 인원을 선택해 원하는 층을 예약하세요.</p>
+        <p class="lede" style="color:rgba(239,233,223,.8)" data-i18n="res_p2">단체·장기 숙박이나 궁금한 점은 문자로 남겨 주세요. 확인하는 대로 답장드립니다.</p>
       </div>
       <div class="res-grid">
         <div class="reveal">
           <div class="res-cards">
-            <div class="res-card" aria-disabled="true">
-              <div><div class="rc-name">Airbnb</div><div class="rc-sub" data-i18n="res_sub">비원스테이 리스팅</div></div>
-              <span class="rc-tag" data-i18n="res_tag">준비 중</span>
-            </div>
-            <div class="res-card" aria-disabled="true">
-              <div><div class="rc-name">Booking.com</div><div class="rc-sub" data-i18n="res_sub2">비원스테이 리스팅</div></div>
-              <span class="rc-tag" data-i18n="res_tag">준비 중</span>
+            <a class="res-live" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener">
+              <span class="rl-k" data-i18n="res_live_k">실시간 예약</span>
+              <span class="rl-t" data-i18n="res_live_t">BIWON STAY 실시간 예약</span>
+              <span class="rl-s" data-i18n="res_live_s">오늘부터 3개월 이내 날짜로 예약할 수 있습니다.</span>
+              <span class="rl-go arrow-after" data-i18n="res_live_go">바로 예약하기</span>
+            </a>
+            <div class="res-partners">
+              <div class="res-card mini" aria-disabled="true">
+                <div><div class="rc-name">Airbnb</div><div class="rc-sub" data-i18n="res_sub">비원스테이 리스팅</div></div>
+                <span class="rc-tag" data-i18n="res_tag">오픈 준비 중</span>
+              </div>
+              <div class="res-card mini" aria-disabled="true">
+                <div><div class="rc-name">Booking.com</div><div class="rc-sub" data-i18n="res_sub2">비원스테이 리스팅</div></div>
+                <span class="rc-tag" data-i18n="res_tag">오픈 준비 중</span>
+              </div>
             </div>
           </div>
           <a class="sms-btn" href="sms:+821024503558">
@@ -632,6 +681,7 @@ ul{padding:0;list-style:none}
   <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="이전 사진">‹</button>
   <img id="lb-img" src="" alt="">
   <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="다음 사진">›</button>
+  <a class="lb-book arrow-after" id="lb-book" href="https://checkin.fillstory.com/ZQW0GGM5/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="lb_book" hidden>이 객실 예약하기</a>
   <div class="lb-cap" id="lb-cap"></div>
 </div>
 
@@ -642,10 +692,10 @@ var I18N = {
   ko: {
     title: "비원스테이 BIWON STAY · 서울 중구 오장동 한옥 호스텔",
     desc: "서울 중구 오장동, 도심 속 고요한 한옥 호스텔 비원스테이. 1층 8인실·2층 6인실·3층 4인실, 2026년 12월 중순 오픈.",
-    nav_about: "소개", nav_rooms: "객실", nav_reserve: "예약", nav_location: "오시는 길", nav_guide: "게스트 가이드",
+    nav_about: "소개", nav_rooms: "객실", nav_reserve: "예약", nav_location: "오시는 길", nav_guide: "게스트 가이드", nav_book: "예약하기",
     hero_sub: "서울 중구 오장동, 도심 속 고요한 한옥 호스텔",
     hero_open: "2026년 12월 중순 오픈",
-    cta_guide: "게스트 가이드 보기", cta_loc: "오시는 길 &amp; 문의",
+    cta_guide: "게스트 가이드 보기", cta_loc: "오시는 길 &amp; 문의", cta_book: "예약하기",
     fact_l1: "객실", fact_v1: "1F · 2F · 3F · 3실",
     fact_l2: "정원", fact_v2: "최대 18인",
     fact_l3: "체크인", fact_v3: "15:00 · 셀프 체크인",
@@ -660,7 +710,7 @@ var I18N = {
     hl3_t: "혼자서도 편한 체크인", hl3_d: "현관 QR로 비대면 체크인, 객실마다 개별 초고속 Wi-Fi. 늦은 도착은 문자로 미리 알려 주세요.",
     rooms_h: "세 개의 층, 세 가지 결",
     rooms_lead: "각 층은 작은 집 한 채처럼 쓰입니다. 사진을 누르면 크게 볼 수 있습니다.",
-    rooms_open20: "사진 20장 전체 보기",
+    rooms_open20: "사진 20장 전체 보기", rooms_book: "예약하기",
     r1_t: "1층 · 8인실", r1_s: "최대 8인 · 퀸 침대 4개",
     r1_d: "둥근 한지 천장등 아래 벙크 베드와 긴 다이닝 테이블, 간이 주방과 세탁·건조기가 함께 있습니다. 여럿이 오래 머무는 층.",
     r1_c1: "원형 한지 조명", r1_c2: "퀸 침대 4", r1_c3: "대형 다이닝", r1_c4: "세탁·건조기", r1_c5: "간이 주방",
@@ -674,9 +724,10 @@ var I18N = {
     rooms_amen: "<strong>모든 객실 공통</strong>샴푸·컨디셔너·바디워시·핸드워시·수건(1인 2장). 칫솔·치약은 제공하지 않습니다.",
     band_q: "밤이 되면, 골목 끝 불빛이 먼저 도착을 알립니다.",
     res_h: "예약 안내",
-    res_p1: "에어비앤비와 부킹닷컴 리스팅을 준비하고 있습니다. 오픈과 함께 이곳에서 바로 예약하실 수 있습니다.",
-    res_p2: "그 전에 궁금한 점이나 단체·장기 문의는 문자로 남겨 주세요. 확인하는 대로 답장드립니다.",
-    res_sub: "비원스테이 리스팅", res_sub2: "비원스테이 리스팅", res_tag: "준비 중",
+    res_p1: "아래 예약하기 버튼을 누르시면 비원스테이 실시간 예약 화면으로 바로 이동합니다. 날짜와 인원을 선택해 원하는 층을 예약하세요.",
+    res_p2: "단체·장기 숙박이나 궁금한 점은 문자로 남겨 주세요. 확인하는 대로 답장드립니다.",
+    res_sub: "비원스테이 리스팅", res_sub2: "비원스테이 리스팅", res_tag: "오픈 준비 중",
+    res_live_k: "실시간 예약", res_live_t: "BIWON STAY 실시간 예약", res_live_s: "오늘부터 3개월 이내 날짜로 예약할 수 있습니다.", res_live_go: "바로 예약하기",
     res_sms_l: "문자로 문의하기 · 전화 상담 없음",
     res_note: "전화 통화는 운영하지 않습니다. 문자·메신저로만 안내드리며, 영어 메시지도 환영합니다.",
     res_co: "<strong style=\"color:#EFE9DF\">체크인 15:00 · 체크아웃 11:00</strong>현관 QR로 체크인하시면 자동으로 연동되어 휴대폰으로 입구문·객실 문을 열 수 있고, 객실 비밀번호도 함께 공유됩니다.",
@@ -693,6 +744,7 @@ var I18N = {
     ft_h1: "찾아오시는 길", ft_h2: "둘러보기", ft_sms: "문자 전용",
     ft_biz: "사업자등록번호", ft_rights: "모든 권리 보유.",
     route_btn: "구글 지도 도보 길찾기", route_cap: "지도를 누르면 크게 볼 수 있습니다 · 베이튼호텔·동대문역사문화공원역에서 오는 길, 인천공항 갈 때 타는 버스 정류장",
+    lb_book: "이 객실 예약하기",
   },
   en: {
     title: "BIWON STAY · A hanok hostel in Ojang-dong, Seoul",
@@ -1002,6 +1054,7 @@ var IMG_BASE = "";
 var lb = document.getElementById("lb");
 var lbImg = document.getElementById("lb-img");
 var lbCap = document.getElementById("lb-cap");
+var lbBook = document.getElementById("lb-book");
 var curGal = null;
 var curIdx = 0;
 
@@ -1018,6 +1071,7 @@ function renderSlide(){
 }
 function openLb(key, idx){
   curGal = GALLERIES[key]; if (!curGal) return;
+  if (lbBook) lbBook.hidden = (key === "route");
   curIdx = Math.max(0, Math.min(idx || 0, curGal.photos.length - 1));
   renderSlide();
   lb.classList.add("show");
